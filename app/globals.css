@@ -69,8 +69,50 @@
   }
 }
 
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1.08) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(-1%, -0.5%, 0);
+  }
+}
+
+@keyframes heroReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideProgress {
+  0% {
+    transform: scaleX(0);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
 .animate-tide-breath {
   animation: tideBreath 7s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+.animate-ken-burns {
+  animation: kenBurnsSlow 8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-hero-reveal {
+  animation: heroReveal 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-slide-progress {
+  transform-origin: left;
+  animation: slideProgress 6.5s linear forwards;
 }
 
 @media (prefers-reduced-motion: reduce) {

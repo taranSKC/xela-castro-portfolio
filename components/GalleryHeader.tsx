@@ -31,7 +31,11 @@ export function GalleryHeader() {
       <header className="fixed top-0 left-0 right-0 z-40 border-b border-sand/50 bg-gesso/80 backdrop-blur-md">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-10">
           {/* Brand */}
-          <Link href="/" className="group flex flex-col focus:outline-none">
+          <Link
+            href="/"
+            translate="no"
+            className="notranslate group flex flex-col focus:outline-none"
+          >
             <span className="font-serif text-xl tracking-[0.08em] text-atlantic sm:text-2xl">
               XELA CASTRO
             </span>
@@ -107,7 +111,8 @@ export function GalleryHeader() {
             <div
               role="group"
               aria-label="Language"
-              className="flex items-center rounded-full border border-sand/80 bg-linen/70 p-0.5 font-mono text-[10px]"
+              translate="no"
+              className="notranslate flex items-center rounded-full border border-sand/80 bg-linen/70 p-0.5 font-mono text-[10px]"
             >
               <button
                 type="button"
