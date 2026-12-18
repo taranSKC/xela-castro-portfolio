@@ -106,9 +106,9 @@ export function HomeJourney() {
             );
           })}
 
-          {/* Targeted Atlantic Scrims: vivid art stays rich, text zone stays 100% readable */}
-          <div className="absolute inset-0 z-20 bg-gradient-to-t from-abyss/85 via-abyss/35 to-abyss/20 md:hidden" />
-          <div className="absolute inset-0 z-20 hidden bg-gradient-to-r from-abyss/85 via-abyss/45 to-abyss/10 md:block" />
+          {/* Lighter Atlantic Scrims: painting shines brightly while text stays legible */}
+          <div className="absolute inset-0 z-20 bg-gradient-to-t from-abyss/70 via-abyss/20 to-transparent md:hidden" />
+          <div className="absolute inset-0 z-20 hidden bg-gradient-to-r from-abyss/70 via-abyss/25 to-transparent md:block" />
         </div>
 
         {/* Hero Foreground Typography — Luminous Gesso on Scrim */}
@@ -120,13 +120,7 @@ export function HomeJourney() {
                 : "translate-y-2 opacity-0"
             }`}
           >
-            <span className="inline-block rounded-full border border-gesso/25 bg-abyss/40 px-3 py-1 font-mono text-[10px] uppercase tracking-[0.22em] text-seafoam backdrop-blur-sm sm:text-[11px]">
-              {lang === "es"
-                ? `Sala 0${slideIdx + 1} · Galicia, Atlántico`
-                : `Room 0${slideIdx + 1} · Galicia, Atlantic`}
-            </span>
-
-            <h1 className="mt-4 font-serif text-5xl leading-[0.98] font-normal tracking-tight text-gesso drop-shadow-[0_2px_18px_rgba(8,26,36,0.65)] sm:text-6xl lg:text-7xl">
+            <h1 className="font-serif text-5xl leading-[0.98] font-normal tracking-tight text-gesso drop-shadow-[0_2px_18px_rgba(8,26,36,0.65)] sm:text-6xl lg:text-7xl">
               {lang === "es" ? slide.titleEs : slide.titleEn}
             </h1>
 
@@ -134,7 +128,7 @@ export function HomeJourney() {
               {lang === "es" ? slide.subEs : slide.subEn}
             </p>
 
-            <div className="mt-7">
+            <div className="mt-7 flex flex-col items-start gap-3">
               <Link
                 href={slide.ctaHref}
                 className="group inline-flex items-center gap-3 rounded-full bg-gesso px-6 py-3 text-xs font-medium uppercase tracking-[0.16em] text-abyss shadow-[0_12px_30px_-8px_rgba(0,0,0,0.45)] transition-all hover:bg-linen"
@@ -147,6 +141,12 @@ export function HomeJourney() {
                   →
                 </span>
               </Link>
+
+              <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-gesso/75 drop-shadow-[0_1px_6px_rgba(8,26,36,0.8)]">
+                {lang === "es"
+                  ? `Sala 0${slideIdx + 1} · Galicia, Atlántico`
+                  : `Room 0${slideIdx + 1} · Galicia, Atlantic`}
+              </span>
             </div>
           </div>
         </div>

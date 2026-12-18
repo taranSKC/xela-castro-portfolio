@@ -28,18 +28,18 @@ export function GalleryHeader() {
 
   return (
     <>
-      <header className="fixed top-0 left-0 right-0 z-40 border-b border-sand/50 bg-gesso/80 backdrop-blur-md">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-10">
+      <header className="fixed top-0 left-0 right-0 z-40 border-b border-sand/50 bg-gesso/85 backdrop-blur-md">
+        <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-4 py-2.5 sm:px-6 sm:py-3 lg:px-10">
           {/* Brand */}
           <Link
             href="/"
             translate="no"
-            className="notranslate group flex flex-col focus:outline-none"
+            className="notranslate group flex shrink-0 flex-col focus:outline-none"
           >
-            <span className="font-serif text-xl tracking-[0.08em] text-atlantic sm:text-2xl">
+            <span className="whitespace-nowrap font-serif text-lg leading-none tracking-[0.08em] text-atlantic sm:text-2xl">
               XELA CASTRO
             </span>
-            <span className="font-mono text-[9px] uppercase tracking-[0.22em] text-seagreen sm:text-[10px]">
+            <span className="mt-1 whitespace-nowrap font-mono text-[8.5px] leading-none uppercase tracking-[0.14em] text-seagreen sm:text-[10px] sm:tracking-[0.2em]">
               {lang === "es" ? "Artista Contemporánea" : "Contemporary Artist"}
             </span>
           </Link>
@@ -71,7 +71,7 @@ export function GalleryHeader() {
           </nav>
 
           {/* Controls: Sound + Lang + Search + Menu */}
-          <div className="flex items-center gap-2 sm:gap-2.5">
+          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2.5">
             {/* Soundscape Toggle */}
             <button
               type="button"
@@ -79,7 +79,7 @@ export function GalleryHeader() {
               title={t.sound.hint}
               aria-pressed={soundOn}
               aria-label={soundOn ? t.sound.on : t.sound.off}
-              className={`flex items-center gap-1.5 rounded-full border px-2.5 py-1.5 text-[11px] tracking-[0.06em] transition-all ${
+              className={`flex h-8 items-center gap-1.5 rounded-full border px-2.5 text-[11px] tracking-[0.06em] transition-all ${
                 soundOn
                   ? "border-seagreen bg-seagreen/15 text-atlantic"
                   : "border-sand/80 bg-gesso/60 text-atlantic/70 hover:border-seagreen/60 hover:text-atlantic"
@@ -112,12 +112,12 @@ export function GalleryHeader() {
               role="group"
               aria-label="Language"
               translate="no"
-              className="notranslate flex items-center rounded-full border border-sand/80 bg-linen/70 p-0.5 font-mono text-[10px]"
+              className="notranslate flex h-8 items-center rounded-full border border-sand/80 bg-linen/70 p-0.5 font-mono text-[10px]"
             >
               <button
                 type="button"
                 onClick={() => setLang("es")}
-                className={`rounded-full px-2 py-1 transition-colors ${
+                className={`rounded-full px-2 py-0.5 transition-colors ${
                   lang === "es"
                     ? "bg-atlantic text-gesso"
                     : "text-atlantic/70 hover:text-atlantic"
@@ -128,7 +128,7 @@ export function GalleryHeader() {
               <button
                 type="button"
                 onClick={() => setLang("en")}
-                className={`rounded-full px-2 py-1 transition-colors ${
+                className={`rounded-full px-2 py-0.5 transition-colors ${
                   lang === "en"
                     ? "bg-atlantic text-gesso"
                     : "text-atlantic/70 hover:text-atlantic"
@@ -143,7 +143,7 @@ export function GalleryHeader() {
               type="button"
               onClick={() => setSearchOpen(true)}
               aria-label={lang === "es" ? "Buscar" : "Search"}
-              className="flex h-9 w-9 items-center justify-center rounded-full text-atlantic/80 transition-colors hover:bg-linen hover:text-atlantic"
+              className="flex h-8 w-8 items-center justify-center rounded-full text-atlantic/80 transition-colors hover:bg-linen hover:text-atlantic"
             >
               <svg
                 className="h-[18px] w-[18px]"
