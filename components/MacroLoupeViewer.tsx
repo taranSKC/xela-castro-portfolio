@@ -33,10 +33,19 @@ export function MacroLoupeViewer({
 }: MacroLoupeViewerProps) {
   const [loupeActive, setLoupeActive] = useState(false);
   const [wallScale, setWallScale] = useState(false);
-  const [pos, setPos] = useState({ x: 50, y: 50, visible: false });
+  const [loupeState, setLoupeState] = useState<{
+    px: number;
+    py: number;
+    w: number;
+    h: number;
+    touchOffset: number;
+    visible: boolean;
+  }>({ px: 0, py: 0, w: 0, h: 0, touchOffset: 0, visible: false });
   const stageRef = useRef<HTMLDivElement | null>(null);
 
   const t = UI_COPY[lang].viewer;
+  const ZOOM = 2.6;
+  const LOUPE_SIZE = 160;
 
   useEffect(() => {
     if (!artwork) return;
@@ -55,13 +64,50 @@ export function MacroLoupeViewer({
 
   if (!artwork) return null;
 
-  const updatePointerPos = (clientX: number, clientY: number) => {
+  const updatePointerPos = (
+    clientX: number,
+    clientY: number,
+    pointerType?: string
+  ) => {
     const el = stageRef.current;
     if (!el) return;
     const rect = el.getBoundingClientRect();
-    const x = Math.max(0, Math.min(100, ((clientX - rect.left) / rect.width) * 100));
-    const y = Math.max(0, Math.min(100, ((clientY - rect.top) / rect.height) * 100));
-    setPos({ x, y, visible: true });
+    if (rect.width === 0 || rect.height === 0) return;
+    const touchOffset = pointerType === "touch" ? 56 : 0;
+    const px = Math.max(0, Math.min(rect.width, clientX - rect.left));
+    const py = Math.max(
+      0,
+      Math.min(rect.height, clientY - rect.top - touchOffset)
+    );
+    setLoupeState({
+      px,
+      py,
+      w: rect.width,
+      h: rect.height,
+      touchOffset,
+      visible: true,
+    });
+  };
+
+  const toggleLoupe = () => {
+    setWallScale(false);
+    setLoupeActive((prev) => {
+      const next = !prev;
+      if (next && stageRef.current) {
+        const rect = stageRef.current.getBoundingClientRect();
+        setLoupeState({
+          px: rect.width / 2,
+          py: rect.height / 2,
+          w: rect.width,
+          h: rect.height,
+          touchOffset: 0,
+          visible: true,
+        });
+      } else {
+        setLoupeState((s) => ({ ...s, visible: false }));
+      }
+      return next;
+    });
   };
 
   const sizeCm = parseSizeCm(artwork.dimensions);
@@ -160,42 +206,66 @@ export function MacroLoupeViewer({
           ) : (
             /* Intimate Artwork & Macro Loupe Stage */
             <div className="flex w-full max-w-xl flex-col items-center">
-              <div
-                ref={stageRef}
-                onPointerMove={(e) => {
-                  if (loupeActive) updatePointerPos(e.clientX, e.clientY);
-                }}
-                onPointerDown={(e) => {
-                  if (loupeActive) updatePointerPos(e.clientX, e.clientY);
-                }}
-                onPointerLeave={() => setPos((p) => ({ ...p, visible: false }))}
-                className={`relative w-full overflow-hidden rounded-sm bg-gesso p-2 shadow-[0_26px_60px_-18px_rgba(14,42,56,0.24)] sm:p-3 ${
-                  loupeActive ? "cursor-crosshair touch-none" : ""
-                }`}
-              >
-                <div className="relative aspect-[4/5] w-full overflow-hidden bg-linen/40 sm:aspect-auto sm:min-h-[420px] sm:max-h-[64vh]">
+              <div className="flex w-full items-center justify-center rounded-sm bg-gesso p-2 shadow-[0_26px_60px_-18px_rgba(14,42,56,0.24)] sm:p-3">
+                <div
+                  ref={stageRef}
+                  onPointerDown={(e) => {
+                    if (!loupeActive) return;
+                    e.currentTarget.setPointerCapture(e.pointerId);
+                    updatePointerPos(e.clientX, e.clientY, e.pointerType);
+                  }}
+                  onPointerMove={(e) => {
+                    if (!loupeActive) return;
+                    updatePointerPos(e.clientX, e.clientY, e.pointerType);
+                  }}
+                  onPointerLeave={(e) => {
+                    if (e.pointerType !== "touch") {
+                      setLoupeState((s) => ({ ...s, visible: false }));
+                    }
+                  }}
+                  className={`relative inline-block overflow-hidden bg-linen/40 ${
+                    loupeActive ? "cursor-none touch-none select-none" : ""
+                  }`}
+                >
                   <Image
                     src={artwork.image}
                     alt={artwork.title}
                     width={1200}
                     height={1400}
                     priority
-                    className="h-full w-full object-contain select-none"
+                    draggable={false}
+                    className="block h-auto max-h-[56vh] w-auto max-w-full object-contain select-none sm:max-h-[64vh]"
                   />
 
                   {/* Macro Magnifier Loupe */}
-                  {loupeActive && pos.visible && (
+                  {loupeActive && loupeState.visible && loupeState.w > 0 && (
                     <div
                       aria-hidden="true"
                       style={{
-                        left: `${pos.x}%`,
-                        top: `${pos.y}%`,
-                        backgroundImage: `url(${artwork.image})`,
-                        backgroundPosition: `${pos.x}% ${pos.y}%`,
-                        backgroundSize: "260%",
+                        width: `${LOUPE_SIZE}px`,
+                        height: `${LOUPE_SIZE}px`,
+                        left: `${loupeState.px - LOUPE_SIZE / 2}px`,
+                        top: `${loupeState.py - LOUPE_SIZE / 2}px`,
                       }}
-                      className="pointer-events-none absolute h-36 w-36 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-gesso/90 bg-no-repeat shadow-[0_16px_40px_rgba(8,26,36,0.45)] ring-1 ring-atlantic/25 sm:h-44 sm:w-44"
-                    />
+                      className="pointer-events-none absolute overflow-hidden rounded-full border-2 border-gesso/95 bg-gesso shadow-[0_16px_40px_rgba(8,26,36,0.45)] ring-1 ring-atlantic/25"
+                    >
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={artwork.image}
+                        alt=""
+                        draggable={false}
+                        style={{
+                          width: `${loupeState.w * ZOOM}px`,
+                          height: `${loupeState.h * ZOOM}px`,
+                          maxWidth: "none",
+                          transform: `translate(${
+                            LOUPE_SIZE / 2 - loupeState.px * ZOOM
+                          }px, ${LOUPE_SIZE / 2 - loupeState.py * ZOOM}px)`,
+                        }}
+                        className="pointer-events-none block select-none"
+                      />
+                      <span className="absolute top-1/2 left-1/2 h-2 w-2 -translate-x-1/2 -translate-y-1/2 rounded-full border border-gesso/80 bg-atlantic/30" />
+                    </div>
                   )}
                 </div>
               </div>
@@ -212,10 +282,7 @@ export function MacroLoupeViewer({
           <div className="mt-5 flex flex-wrap items-center justify-center gap-2.5">
             <button
               type="button"
-              onClick={() => {
-                setWallScale(false);
-                setLoupeActive((v) => !v);
-              }}
+              onClick={toggleLoupe}
               className={`rounded-full border px-4 py-2 text-xs tracking-[0.06em] transition-all ${
                 loupeActive && !wallScale
                   ? "border-atlantic bg-atlantic text-gesso"
