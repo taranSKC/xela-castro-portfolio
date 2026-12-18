@@ -1,5 +1,5 @@
-import { PortfolioExperience } from "@/components/PortfolioExperience";
+import { HomeJourney } from "@/components/HomeJourney";
 
 export default function Home() {
-  return <PortfolioExperience />;
+  return <HomeJourney />;
 }

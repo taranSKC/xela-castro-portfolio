@@ -1,8 +1,11 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { catalog } from "@/lib/catalog";
-import { Lang, UI_COPY } from "@/lib/i18n";
+import { UI_COPY } from "@/lib/i18n";
+import { useSite } from "@/components/SiteProvider";
+import { Footer } from "@/components/Footer";
 
 const BIO_EN = [
   "Xela Castro (Vigo) is a painter and ENT (Otolaryngology) medical specialist.",
@@ -22,27 +25,25 @@ const STATEMENT_EN = [
   "My work does not seek to represent the ocean, but to think through it.",
 ];
 
-export function AboutSection({ lang }: { lang: Lang }) {
+export default function AboutPage() {
+  const { lang } = useSite();
   const t = UI_COPY[lang].about;
   const bioParas = lang === "es" ? catalog.about.paragraphs : BIO_EN;
   const statementParas =
     lang === "es" ? catalog.statement.paragraphs : STATEMENT_EN;
 
   return (
-    <section
-      id="artista"
-      className="border-t border-sand/70 bg-linen/45 py-16 text-atlantic sm:py-24 lg:py-28"
-    >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
+    <div className="gesso-grain min-h-screen bg-gesso text-atlantic">
+      <main className="mx-auto max-w-7xl px-5 pt-28 pb-20 sm:px-8 sm:pt-36 lg:px-12">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-start lg:gap-14">
-          {/* Portrait */}
           <div className="lg:col-span-5">
-            <div className="overflow-hidden rounded-sm border border-sand bg-gesso p-3 shadow-[0_24px_60px_-20px_rgba(14,42,56,0.16)] sm:p-4">
-              <div className="relative aspect-[4/5] w-full overflow-hidden bg-linen">
+            <div className="overflow-hidden rounded-xl border border-sand bg-linen/50 p-3 shadow-[0_24px_60px_-20px_rgba(14,42,56,0.18)] sm:p-4">
+              <div className="relative aspect-[4/5] w-full overflow-hidden rounded-lg bg-linen">
                 <Image
                   src={catalog.about.localImage || "/images/xela-about.jpeg"}
                   alt="Xela Castro"
                   fill
+                  priority
                   sizes="(max-width: 1024px) 92vw, 38vw"
                   className="object-cover"
                 />
@@ -53,36 +54,35 @@ export function AboutSection({ lang }: { lang: Lang }) {
             </p>
           </div>
 
-          {/* Bio + Statement */}
           <div className="lg:col-span-7">
             <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-seagreen">
               {t.kicker}
             </span>
-            <h2 className="mt-2 font-serif text-4xl font-normal tracking-tight sm:text-5xl">
+            <h1 className="mt-2 font-serif text-4xl font-normal tracking-tight sm:text-5xl lg:text-6xl">
               {t.title}
-            </h2>
-            <p className="mt-2 font-serif text-xl italic text-seagreen">
+            </h1>
+            <p className="mt-2 font-serif text-xl italic text-seagreen sm:text-2xl">
               {t.subtitle}
             </p>
 
-            <div className="mt-6 space-y-4 text-[15px] leading-relaxed text-atlantic/85 sm:text-base">
+            <div className="mt-7 space-y-4 text-[15px] leading-relaxed text-atlantic/85 sm:text-base">
               {bioParas.map((p, idx) => (
                 <p key={idx}>{p}</p>
               ))}
             </div>
 
-            {/* Artist Statement Block */}
-            <div className="mt-10 border-t border-sand pt-8">
-              <h3 className="font-mono text-[11px] uppercase tracking-[0.2em] text-seagreen">
+            {/* Artist Statement */}
+            <div id="manifiesto" className="mt-12 border-t border-sand pt-10">
+              <h2 className="font-mono text-[11px] uppercase tracking-[0.2em] text-seagreen">
                 {t.statementTitle}
-              </h3>
-              <div className="mt-4 space-y-3.5 text-[15px] leading-relaxed text-atlantic/80">
+              </h2>
+              <div className="mt-5 space-y-4 text-[15px] leading-relaxed text-atlantic/80 sm:text-base">
                 {statementParas.map((p, idx) => (
                   <p
                     key={idx}
                     className={
                       idx === statementParas.length - 1
-                        ? "font-serif text-xl italic text-atlantic"
+                        ? "font-serif text-2xl italic text-atlantic"
                         : ""
                     }
                   >
@@ -91,9 +91,26 @@ export function AboutSection({ lang }: { lang: Lang }) {
                 ))}
               </div>
             </div>
+
+            <div className="mt-10 flex flex-wrap gap-4">
+              <Link
+                href="/series/sons-do-mar"
+                className="rounded-full bg-atlantic px-7 py-3.5 text-xs uppercase tracking-[0.16em] text-gesso transition-colors hover:bg-abyss"
+              >
+                {lang === "es" ? "Explorar las series" : "Explore the series"} →
+              </Link>
+              <Link
+                href="/contact"
+                className="rounded-full border border-sand px-7 py-3.5 text-xs uppercase tracking-[0.16em] text-atlantic transition-colors hover:border-seagreen"
+              >
+                {lang === "es" ? "Contactar con el estudio" : "Contact the studio"}
+              </Link>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </main>
+
+      <Footer />
+    </div>
   );
 }

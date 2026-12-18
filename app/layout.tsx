@@ -1,5 +1,12 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Plus_Jakarta_Sans, IBM_Plex_Mono } from "next/font/google";
+import {
+  Cormorant_Garamond,
+  Plus_Jakarta_Sans,
+  IBM_Plex_Mono,
+} from "next/font/google";
+import { SiteProvider } from "@/components/SiteProvider";
+import { GalleryHeader } from "@/components/GalleryHeader";
+import { SearchOverlay } from "@/components/SearchOverlay";
 import "./globals.css";
 
 const cormorant = Cormorant_Garamond({
@@ -25,16 +32,9 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Xela Castro · Pintura Contemporánea | Energía hecha materia",
+  title: "Xela Castro · Pintura Contemporánea | Donde el mar se vuelve memoria",
   description:
     "Exposición viva y archivo de obra de Xela Castro (Vigo / Ourense, Galicia). Pintura contemporánea entre el Atlántico, la materia mineral y la escucha clínica.",
-  openGraph: {
-    title: "Xela Castro · Pintura Contemporánea",
-    description:
-      "El mar no como paisaje, sino como sistema de fuerzas. Descubre las series Sons do Mar, Mar Interior, Bosones, Galiza y Pequerrechos.",
-    type: "website",
-    locale: "es_ES",
-  },
 };
 
 export const viewport: Viewport = {
@@ -55,7 +55,11 @@ export default function RootLayout({
       className={`${cormorant.variable} ${jakarta.variable} ${plexMono.variable}`}
     >
       <body className="min-h-screen bg-gesso text-atlantic antialiased selection:bg-seagreen/20">
-        {children}
+        <SiteProvider>
+          <GalleryHeader />
+          <SearchOverlay />
+          {children}
+        </SiteProvider>
       </body>
     </html>
   );
