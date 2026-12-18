@@ -5,7 +5,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { catalog } from "@/lib/catalog";
 import { useSite } from "./SiteProvider";
-import { AtlanticTideCanvas } from "./AtlanticTideCanvas";
 import { Footer } from "./Footer";
 
 const HERO_SLIDES = [
@@ -21,7 +20,6 @@ const HERO_SLIDES = [
     ctaHref: "/series/sons-do-mar",
     ctaEs: "Explorar la colección",
     ctaEn: "Explore the Collection",
-    objectPos: "object-[70%_25%] md:object-center",
   },
   {
     id: "02",
@@ -35,7 +33,6 @@ const HERO_SLIDES = [
     ctaHref: "/series/mar-interior",
     ctaEs: "Entrar en Mar Interior",
     ctaEn: "Enter Mar Interior",
-    objectPos: "object-center",
   },
   {
     id: "03",
@@ -49,17 +46,30 @@ const HERO_SLIDES = [
     ctaHref: "/series/galiza",
     ctaEs: "Descubrir Galiza",
     ctaEn: "Discover Galiza",
-    objectPos: "object-center",
   },
 ];
 
 export function HomeJourney() {
   const { lang } = useSite();
   const [slideIdx, setSlideIdx] = useState(0);
+  const [textVisible, setTextVisible] = useState(true);
+
+  const goToSlide = (nextIdx: number) => {
+    if (nextIdx === slideIdx) return;
+    setTextVisible(false);
+    setTimeout(() => {
+      setSlideIdx(nextIdx);
+      setTextVisible(true);
+    }, 320);
+  };
 
   useEffect(() => {
     const timer = setInterval(() => {
-      setSlideIdx((prev) => (prev + 1) % HERO_SLIDES.length);
+      setTextVisible(false);
+      setTimeout(() => {
+        setSlideIdx((prev) => (prev + 1) % HERO_SLIDES.length);
+        setTextVisible(true);
+      }, 320);
     }, 6500);
     return () => clearInterval(timer);
   }, []);
@@ -69,91 +79,80 @@ export function HomeJourney() {
 
   return (
     <div className="gesso-grain min-h-screen bg-gesso text-atlantic">
-      {/* ACT I: VIVID EDITORIAL MULTI-SLIDE HERO */}
-      <section className="relative flex min-h-[100svh] flex-col justify-between overflow-hidden pt-20 pb-8 sm:pt-24 sm:pb-10">
-        {/* Background Layer: Stacked Cross-Dissolve Paintings with Ken Burns */}
-        <div className="pointer-events-none absolute inset-0 overflow-hidden bg-gesso">
-          {HERO_SLIDES.map((s, i) => {
-            const isActive = i === slideIdx;
-            return (
-              <div
-                key={s.id}
-                className={`absolute inset-y-0 right-0 w-full transition-opacity duration-1000 ease-out md:w-[68%] lg:w-[62%] ${
-                  isActive ? "z-10 opacity-100" : "z-0 opacity-0"
-                }`}
-              >
-                <div
-                  key={`${s.id}-${isActive ? "active" : "idle"}`}
-                  className={`relative h-full w-full ${
-                    isActive ? "animate-ken-burns" : ""
-                  }`}
-                >
-                  <Image
-                    src={s.image}
-                    alt={lang === "es" ? s.titleEs : s.titleEn}
-                    fill
-                    priority={i === 0}
-                    sizes="(max-width: 768px) 100vw, 65vw"
-                    className={`object-cover ${s.objectPos} contrast-[1.06] saturate-[1.08]`}
-                  />
-                </div>
-                {/* Soft localized left-edge feathering ONLY so painting stays vivid */}
-                <div
-                  className="absolute inset-0"
-                  style={{
-                    background:
-                      "linear-gradient(90deg, #F6F3EC 0%, rgba(246,243,236,0.78) 24%, rgba(246,243,236,0.18) 55%, rgba(246,243,236,0) 85%)",
-                  }}
-                />
-                {/* Subtle top & bottom edge polish */}
-                <div className="absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-gesso/70 to-transparent" />
-                <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-gesso/85 via-gesso/25 to-transparent" />
-              </div>
-            );
-          })}
-
-          {/* Subtle living WebGL tide shimmer blended gently */}
-          <div className="absolute inset-0 z-20 opacity-20 mix-blend-multiply">
-            <AtlanticTideCanvas />
+      {/* ACT I: CLEAN SPLIT EDITORIAL HERO — ZERO OVERLAP, ZERO GLITCH */}
+      <section className="relative flex min-h-[100svh] flex-col justify-between overflow-hidden bg-gesso pt-16 pb-6 sm:pt-20 sm:pb-10">
+        <div className="mx-auto grid w-full max-w-7xl flex-1 grid-cols-1 items-center gap-6 px-5 py-4 sm:px-8 lg:grid-cols-12 lg:gap-12 lg:px-12">
+          {/* ARTWORK STAGE (Top on mobile, Right on desktop — 100% vivid & unobstructed) */}
+          <div className="order-1 lg:order-2 lg:col-span-6">
+            <div className="relative mx-auto aspect-[4/3] w-full overflow-hidden rounded-2xl border border-sand/80 bg-linen shadow-[0_28px_65px_-20px_rgba(14,42,56,0.28)] sm:aspect-[4/4] lg:aspect-[4/5] lg:max-w-lg">
+              {HERO_SLIDES.map((s, i) => {
+                const isActive = i === slideIdx;
+                return (
+                  <div
+                    key={s.id}
+                    className={`absolute inset-0 transition-all duration-[1400ms] ease-out ${
+                      isActive
+                        ? "z-10 scale-100 opacity-100"
+                        : "z-0 scale-105 opacity-0"
+                    }`}
+                  >
+                    <Image
+                      src={s.image}
+                      alt={lang === "es" ? s.titleEs : s.titleEn}
+                      fill
+                      priority={i === 0}
+                      sizes="(max-width: 1024px) 92vw, 44vw"
+                      className="object-cover object-center"
+                    />
+                  </div>
+                );
+              })}
+            </div>
           </div>
-        </div>
 
-        {/* Hero Foreground Typography — Re-animates smoothly on slide change */}
-        <div className="relative z-30 mx-auto flex w-full max-w-7xl flex-1 flex-col justify-center px-5 sm:px-8 lg:px-12">
-          <div key={slide.id} className="animate-hero-reveal max-w-lg">
-            <span className="inline-block rounded-full border border-atlantic/15 bg-gesso/80 px-3 py-1 font-mono text-[10px] uppercase tracking-[0.22em] text-seagreen backdrop-blur-sm">
-              {lang === "es"
-                ? `Sala 0${slideIdx + 1} · Galicia`
-                : `Room 0${slideIdx + 1} · Galicia`}
-            </span>
+          {/* EDITORIAL TYPOGRAPHY (Bottom on mobile, Left on desktop — on pure #F6F3EC) */}
+          <div className="order-2 lg:order-1 lg:col-span-6">
+            <div
+              className={`max-w-xl transition-all duration-500 ease-out ${
+                textVisible
+                  ? "translate-y-0 opacity-100"
+                  : "translate-y-2 opacity-0"
+              }`}
+            >
+              <span className="inline-block font-mono text-[10px] uppercase tracking-[0.22em] text-seagreen sm:text-[11px]">
+                {lang === "es"
+                  ? `Sala 0${slideIdx + 1} · Galicia, Atlántico`
+                  : `Room 0${slideIdx + 1} · Galicia, Atlantic`}
+              </span>
 
-            <h1 className="mt-4 font-serif text-5xl leading-[0.96] font-normal tracking-tight text-atlantic drop-shadow-[0_1px_12px_rgba(246,243,236,0.9)] sm:text-6xl lg:text-7xl">
-              {lang === "es" ? slide.titleEs : slide.titleEn}
-            </h1>
+              <h1 className="mt-3 font-serif text-4xl leading-[1.02] font-normal tracking-tight text-atlantic sm:text-6xl lg:text-7xl">
+                {lang === "es" ? slide.titleEs : slide.titleEn}
+              </h1>
 
-            <p className="mt-5 max-w-md rounded-sm bg-gesso/55 px-1 py-0.5 text-base leading-relaxed text-atlantic/90 backdrop-blur-[2px] sm:bg-transparent sm:px-0 sm:text-lg sm:backdrop-blur-none">
-              {lang === "es" ? slide.subEs : slide.subEn}
-            </p>
+              <p className="mt-4 max-w-md text-[15px] leading-relaxed text-atlantic/80 sm:mt-6 sm:text-lg">
+                {lang === "es" ? slide.subEs : slide.subEn}
+              </p>
 
-            <div className="mt-7">
-              <Link
-                href={slide.ctaHref}
-                className="group inline-flex items-center gap-3 rounded-full bg-atlantic px-6 py-3 text-xs uppercase tracking-[0.16em] text-gesso shadow-[0_12px_30px_-10px_rgba(14,42,56,0.45)] transition-all hover:bg-abyss"
-              >
-                <span>{lang === "es" ? slide.ctaEs : slide.ctaEn}</span>
-                <span
-                  aria-hidden="true"
-                  className="transition-transform duration-300 group-hover:translate-x-1"
+              <div className="mt-6 sm:mt-8">
+                <Link
+                  href={slide.ctaHref}
+                  className="group inline-flex items-center gap-3 rounded-full bg-atlantic px-6 py-3 text-xs uppercase tracking-[0.16em] text-gesso shadow-[0_12px_30px_-10px_rgba(14,42,56,0.4)] transition-all hover:bg-abyss"
                 >
-                  →
-                </span>
-              </Link>
+                  <span>{lang === "es" ? slide.ctaEs : slide.ctaEn}</span>
+                  <span
+                    aria-hidden="true"
+                    className="transition-transform duration-300 group-hover:translate-x-1"
+                  >
+                    →
+                  </span>
+                </Link>
+              </div>
             </div>
           </div>
         </div>
 
         {/* Bottom Bar: 01 / 03 Live Progress Indicator + Circular Down Cue */}
-        <div className="relative z-30 mx-auto flex w-full max-w-7xl items-end justify-between px-5 sm:px-8 lg:px-12">
+        <div className="mx-auto flex w-full max-w-7xl items-end justify-between px-5 pt-2 sm:px-8 lg:px-12">
           <div className="flex items-center gap-4">
             <div className="flex flex-col font-mono text-xs leading-tight text-atlantic">
               <span className="font-medium">{slide.id}</span>
@@ -165,7 +164,7 @@ export function HomeJourney() {
                   key={s.id}
                   type="button"
                   aria-label={`Slide ${s.id}`}
-                  onClick={() => setSlideIdx(i)}
+                  onClick={() => goToSlide(i)}
                   className="relative h-[3px] w-10 overflow-hidden rounded-full bg-atlantic/20 transition-all hover:bg-atlantic/35"
                 >
                   {i === slideIdx && (
@@ -184,7 +183,7 @@ export function HomeJourney() {
             aria-label={
               lang === "es" ? "Bajar a colecciones" : "Scroll to collections"
             }
-            className="flex h-11 w-11 items-center justify-center rounded-full border border-atlantic/30 bg-gesso/85 text-atlantic shadow-sm backdrop-blur-sm transition-all hover:border-atlantic hover:bg-atlantic hover:text-gesso"
+            className="flex h-10 w-10 items-center justify-center rounded-full border border-atlantic/30 bg-gesso text-atlantic transition-all hover:border-atlantic hover:bg-atlantic hover:text-gesso sm:h-11 sm:w-11"
           >
             ↓
           </a>
