@@ -1,0 +1,2902 @@
+{
+  "about": {
+    "paragraphs": [
+      "Xela Castro (Vigo) es pintora y médica especialista en ORL.",
+      "Desarrolla una práctica pictórica centrada en la energía como materia: el mar no como paisaje sino como sistema de fuerzas, la materia como registro de procesos que ocurren antes de que la vista los capte.",
+      "Trabaja con capas de acrílico, gesso, arena, pigmentos minerales y micas sobre lienzo y chapa, generando superficies que sedimentan, se agrietan y acumulan tiempo.",
+      "Su formación médica no discurre al margen de este trabajo. La escucha clínica, la atención a lo que el cuerpo registra antes de nombrarlo, y el rigor en la observación de procesos invisibles son la misma operación en el laboratorio y en el estudio.",
+      "Desarrolla cuatro series activas - Sons do Mar, Bosones, Mar Interior y Galiza - y una investigación en curso sobre la relación entre color, frecuencia y percepción.",
+      "Vive y trabaja en Ourense, Galicia."
+    ],
+    "image": "https://images.squarespace-cdn.com/content/v1/692b21954124973d68730705/2d876600-4707-425f-8f81-dcc0503de7bb/IMG_2736.jpeg",
+    "localImage": "/images/xela-about.jpeg"
+  },
+  "statement": {
+    "paragraphs": [
+      "Mi pintura no parte del paisaje, sino de la observación de cómo la energía se organiza hasta producir forma.",
+      "El mar es el sistema natural donde ese proceso se hace visible. En él aparecen corrientes, turbulencias y condensaciones que transforman continuamente la materia.",
+      "En mis obras utilizo el océano como lenguaje para explorar estos procesos. La espuma, la erosión y las fracturas de la roca no funcionan como elementos descriptivos, sino como registros de fuerzas en interacción.",
+      "A través de capas de materia pictórica —arena, pigmento, veladuras— intento reproducir el comportamiento de esos sistemas dinámicos.",
+      "Las primeras obras surgieron de la observación directa del mar en la serie Sons do Mar. Más adelante el lenguaje se concentró en la aparición de núcleos y estructuras en la serie Bosones. En ambos casos la pintura investiga el mismo fenómeno: el momento en que la energía se organiza y da lugar a forma.",
+      "Mi trabajo no busca representar el océano, sino pensar a través de él ."
+    ]
+  },
+  "contact": {
+    "paragraphs": [
+      "Trabajo desde Galicia.",
+      "Para consultas sobre obra disponible, proyectos o colaboraciones, puedes escribirme a través del formulario.",
+      "Responderé personalmente a la mayor brevedad posible."
+    ],
+    "image": "https://images.squarespace-cdn.com/content/v1/692b21954124973d68730705/2c905f50-831c-449f-80c1-b6286dc85ac4/IMG_4286.jpg",
+    "localImage": "/images/xela-contact.jpg"
+  },
+  "heroImage": "https://images.squarespace-cdn.com/content/v1/692b21954124973d68730705/076fcbd7-c2cf-4375-8f18-3e9a8dcab340/vrao.jpeg",
+  "series": [
+    {
+      "id": "galiza",
+      "title": "Galiza",
+      "subtitle": "Lo que la tierra gallega nombró antes de que existiera el lenguaje científico.",
+      "intro": [
+        "Galiza es una serie que trabaja con las figuras de la mitología galleg, no como iconografía ni como ilustración, sino como campos de fuerza. Cada criatura, cada entidad, cada presencia que la tradición oral conservó durante siglos nombra algo que ocurre en la materia, en el cuerpo y en el territorio antes de que la razón lo clasifique.",
+        "La mitología gallega no es folklore. Es un sistema de conocimiento que operó durante milenios para nombrar lo que la ciencia todavía está aprendiendo a medir : las fuerzas que custodian, las que advierten, las que transforman, las que permanecen cuando todo lo visible ha desaparecido.",
+        "En esta serie, la pintura no representa estas entidades. Las convoca como estados: densidades, umbrales, presencias que organizan la materia pictórica desde dentro. Los materiales - gesso mineral, arena, sal , veladuras profundas - no ilustran el mito. son el sustrato donde el mito todavía late."
+      ],
+      "works": [
+        {
+          "id": "galiza-1",
+          "series": "galiza",
+          "seriesTitle": "Galiza",
+          "group": null,
+          "title": "Urco",
+          "dimensions": "60 × 60 cm - Lienzo",
+          "catalogCode": "XC",
+          "materials": "Acrílico, gesso, arena, sal, veladuras minerales",
+          "available": true,
+          "status": "available",
+          "story": [
+            "El Urco no anuncia. Aparece.",
+            "No hay en esta obra horizonte tranquilo ni superficie en calma. La composición se organiza desde abajo: una masa densa y oscura que asciende, que empuja, que ocupa el centro sin pedir permiso. El movimiento no es explosivo - es inevitable. Como algo que lleva mucho tiempo formándose bajo la superficie y que en un momento dado simplemente está.",
+            "La cresta blanca en la zona inferior no es espuma decorativa. Es el instante exacto de la ruptura - el único segundo visible entre lo que estaba oculto y lo que ya no puede ocultarse.",
+            "Los bordes de cobre oxidado no son accidente. Son el tiempo acumulado , la materia antigua que precede a toda aparición. Y la apertura luminosa en la zona superior no es destino. Es lo que el Urco deja expuesto cuando pasa.",
+            "La pintura no representa un ser mitológico. Registra el momento que el Urco siempre anuncia: algo está a punto de cambiar."
+          ],
+          "image": "/artworks/galiza/galiza-1.jpeg"
+        },
+        {
+          "id": "galiza-2",
+          "series": "galiza",
+          "seriesTitle": "Galiza",
+          "group": null,
+          "title": "Moura",
+          "dimensions": "60 × 90 cm - Lienzo",
+          "catalogCode": "XC",
+          "materials": "Acrílico, gesso mineral , arena, bicarbonato, estuco, mica",
+          "available": true,
+          "status": "available",
+          "story": [
+            "La Moura no guarda por obediencia. Guarda porque sabe lo que se pierde cuando algo se mueve antes de tiempo.",
+            "La obra se organiza con un umbral vertical : una masa densa de materia oscura que ocupa la mitad izquierda - negros, tierras y oro atrapado en las capas más profundas, visible sólo si te acercas. No hay gesto expansivo ni ruptura. Hay peso, custodia, permanencia. El oro no brilla hacia fuera: está retenido, enterrado en la materia comoalgo que no debe ser encontrado todavía.",
+            "La línea que divide la obra no es un corte. Es el territorio donde la Moura opera: el espacio entre lo que se custodia y lo que todavía no puede ser visto. A la derecha, la materia se abre en blanco mineral y textura densa - no vacío, sino presencia que espera.",
+            "La superficie trabaja con gesso mineral, arena y veladuras. Las capas no decoran, sedimentan. Lo que parece apertura no es llegada. Es el umbral que la Moura sostiene desde el otro lado."
+          ],
+          "image": "/artworks/galiza/galiza-2.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "mar-interior",
+      "title": "Mar Interior",
+      "subtitle": "El mar no es un lugar. Es una condición.",
+      "intro": [
+        "Mar interior es una serie que explora los estados que el agua genera en el espacio y en quien lo habita. No representa elmar como paisaje ni como símbolo: lo trata como campo de fuerzas donde la materia, luz y gravedad negocian una forma de coexistir.",
+        "Cada obra se sitúa en un punto distinto de ese campo: la calma que contiene la tensión,el límite donde dos fuerzas se integran sin anularse, la acumulación que registra el tiempo, el umbral que abre sin primeter llegada. Las composiciones no describen lugares concretos. Cartografían relaciones.",
+        "La materia - acrilico, gesso, arena, estuco, mica, veladuras minerales - se trabajan en capas que sedimentan, se agrietan y acumulan densidad. La superficie resultante no es decorativa : actúa sobre el espacio que la rodea, alterando su peso visual y su temperatura cromática. Son obras pensadas para ser habitadas, no únicamente contempladas."
+      ],
+      "works": [
+        {
+          "id": "mar-interior-1",
+          "series": "mar-interior",
+          "seriesTitle": "Mar Interior",
+          "group": null,
+          "title": "Azzurro",
+          "dimensions": "60 x 90 cm - lienzo",
+          "catalogCode": "XC 104",
+          "materials": "Acrílico, pan de oro.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Azzurro se concibe como una pieza arquitectónica cromática .",
+            "No representa un paisaje, sino que actúa sobre el espacio .",
+            "La obra se organiza a partir de un gran plano azul curvo que funciona como bóveda visual. El color estructura, contiene y ordena la mirada, generando una sensación de amplitud serena. No hay gesto expresivo ni ruptura: la superficie fluye de forma continua, pensada para convivir con el entorno y estabilizarlo.",
+            "El azul opera como material constructivo. Su gradación crea profundidad sin dramatismo, favoreciendo la permanencia y el descanso visual. La intervención de pan de oro introduce una línea de luz precisa que delimita el campo pictórico y establece un umbral sutil entre plano y espacio, entre obra y arquitectura.",
+            "Dentro de Sons de Arquitectura, Azzurro funciona como una estancia pictórica : una obra que no se contempla únicamente, sino que se habita . Está pensada para integrarse en espacios contemporáneos, dialogando con la luz natural y amplificando la percepción del lugar desde la calma.",
+            "No es imagen.",
+            "Es estructura sensible ."
+          ],
+          "image": "/artworks/mar-interior/mar-interior-1.jpeg"
+        },
+        {
+          "id": "mar-interior-2",
+          "series": "mar-interior",
+          "seriesTitle": "Mar Interior",
+          "group": null,
+          "title": "Vrao",
+          "dimensions": "120 x 80 cm - Chapa de madera",
+          "catalogCode": "XC 106",
+          "materials": "Acrílico, estuco, pasa de modelar, polvo de mica",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Vrao se concibe como una pieza de transición entre materia y superficie. No representa un paisaje: actúa sobre el espacio como una franja de calma activa, donde la tierra y el agua dejan de oponerse y se integran en un mismo campo pictórico.",
+            "La obra se organiza a partir de una estructura horizontal que funciona como línea de contención visual. Sobre ella, la materia se despliega por capas, generando profundidad sin dramatismo y una lectura progresiva que acompaña la mirada en lugar de dirigirla.",
+            "El color opera como material constructivo. La gradación de azules y turquesas establece un ritmo estable, mientras que las veladuras claras introducen luz y respiración. La incorporación de polvo de mica refuerza la relación con la luz natural, haciendo que la obra varíe sutilmente según el entorno.",
+            "Una obra pensada para integrarse en espacios contemporáneos, dialogando con la arquitectura y aportando una sensación de sostén, silencio y continuidad. No es una imagen.",
+            "Es un límite permeable."
+          ],
+          "image": "/artworks/mar-interior/mar-interior-2.jpeg"
+        },
+        {
+          "id": "mar-interior-3",
+          "series": "mar-interior",
+          "seriesTitle": "Mar Interior",
+          "group": null,
+          "title": "Prestige",
+          "dimensions": "70 x 90 cm - lienzo",
+          "catalogCode": "XC 110",
+          "materials": "Acrílico, Pintura asfáltica, polvo de mica",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Prestige se sitúa en un punto distinto del ciclo: no el movimiento, sino la acumulación.",
+            "La obra se construye desde la gravedad .",
+            "La materia cae, se deposita y se organiza en estratos.",
+            "No hay gesto expansivo ni deriva líquida: hay peso, fricción y permanencia. La zona inferior concentra densidad y memoria. La superior abre un espacio de respiro contenido, sin promesa de fuga.",
+            "Ambas conviven en tensión estable, como ocurre en los procesos naturales cuando el tiempo deja huella.",
+            "Aquí la materia no narra un acontecimiento. Registra un estado:",
+            "el momento en que lo vivido se asienta y adquiere forma sin necesidad de moverse.",
+            "Prestige no representa paisaje ni accidente.",
+            "Es una obra de sedimentación: cuando el flujo se detiene y el resultado permanece."
+          ],
+          "image": "/artworks/mar-interior/mar-interior-3.jpeg"
+        },
+        {
+          "id": "mar-interior-4",
+          "series": "mar-interior",
+          "seriesTitle": "Mar Interior",
+          "group": null,
+          "title": "Gundivós",
+          "dimensions": "60 x 90 cm - lienzo",
+          "catalogCode": "XC 114",
+          "materials": "Acrílico, gesso, arena, polvo de mica y pigmentos minerales.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Gundivós es una obra construida desde la materia. La superficie pictórica se presenta como un territorio erosionado, donde capas de gesso, arena y pigmentos generan una topografía densa, casi geológica, atravesada por corrientes de color.",
+            "La composición se sitúa en un espacio liminar entre agua y tierra. El azul actúa como campo activo, mientras una masa más oscura y terrosa irrumpe desde un borde, estableciendo una tensión contenida que estructura la obra.",
+            "El uso de polvo de mica introduce una vibración lumínica sutil que activa la superficie según el ángulo de visión, reforzando la idea de la pintura como cuerpo vivo y cambiante. La materia no describe: permanece , sedimenta y resiste .",
+            "Gundivós forma parte de una línea de trabajo centrada en la memoria del paisaje y en los procesos de transformación lenta, donde la pintura se entiende como estrato, huella y presencia física en el espacio."
+          ],
+          "image": "/artworks/mar-interior/mar-interior-4.jpeg"
+        },
+        {
+          "id": "mar-interior-5",
+          "series": "mar-interior",
+          "seriesTitle": "Mar Interior",
+          "group": null,
+          "title": "Baroña",
+          "dimensions": "63 x 123 cm - lienzo",
+          "catalogCode": "XC 115",
+          "materials": "Acrílico, gesso, arena, polvo de mica y pigmentos minerales.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Baroña es una obra horizontal concebida como un límite activo entre dos fuerzas: la masa oceánica y la materia terrestre. La composición se organiza en una franja superior de azules densos y vibrantes que descienden y presionan sobre un estrato inferior cálido y terroso, generando una tensión continua.",
+            "La pintura no describe un lugar concreto, sino una relación: empuje y resistencia, profundidad y arraigo. La superficie presenta una materia trabajada, con capas de gesso y pigmento que construyen un relieve irregular, donde el color se sedimenta y la luz queda atrapada en la textura.",
+            "El contraste cromático entre el azul y los ocres no es decorativo, sino estructural. Actúa como eje de la obra y refuerza la sensación de frontera, de territorio expuesto a la transformación constante."
+          ],
+          "image": "/artworks/mar-interior/mar-interior-5.jpeg"
+        },
+        {
+          "id": "mar-interior-6",
+          "series": "mar-interior",
+          "seriesTitle": "Mar Interior",
+          "group": null,
+          "title": "Catedrais",
+          "dimensions": "70 × 100 cm - lienzo",
+          "catalogCode": "XC 122",
+          "materials": "Acrílico, tintas, estuco, veladurs minerales",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Catedrais nace de la experiencia del umbral : la materia que se abre y permite ver más allá. La roca no es aquí obstáculo, sino arquitectura natural que sostiene el paso de la mirada. Como en las catedrales geológicas del litoral atlántico, la erosión no destruye: revela.",
+            "La obra se construye desde capas densas de estuco y veladuras minerales, trabajadas como estratos de tiempo. La materia se compacta, se agrieta y se aligera hasta generar una estructura casi arquitectónica, un arco natural que enmarca el mar. El azul aparece contenido, protegido, como una presencia viva que respira al fondo.",
+            "No hay horizonte abierto ni paisaje descriptivo. Hay un espacio de contemplación. La roca sostiene, el agua espera.",
+            "En Catedrais, la materia se convierte en guardiana. El gesto pictórico no busca representar un lugar concreto, sino activar una memoria común: la de los espacios donde lo natural y lo sagrado coinciden sin necesidad de nombre. Lugares donde el tiempo se ralentiza y el cuerpo comprende antes que la mente.",
+            "Esta pieza forma parte de la investigación Estado de la materia, donde la pintura explora los límites entre lo sólido y lo fluido, entre la permanencia y el tránsito, entre la herida de la piedra y la calma profunda del agua.",
+            "Si al mirarla sientes una llamada silenciosa, no es el paisaje: es tu propia necesidad de espacio interior."
+          ],
+          "image": "/artworks/mar-interior/mar-interior-6.jpeg"
+        },
+        {
+          "id": "mar-interior-7",
+          "series": "mar-interior",
+          "seriesTitle": "Mar Interior",
+          "group": "Frecuencias",
+          "title": "Desxeo",
+          "dimensions": "60 x 80 cm - lienzo",
+          "catalogCode": "XC 123",
+          "materials": "Acrílico, estuco, veladuras minerales",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Desxeo explora un estado de transición material: el momento en que una estructura sólida comienza a ceder y se transforma sin desaparecer. La obra se organiza en bandas horizontales que evocan estratos naturales —tierra, hielo, agua— no como paisaje descriptivo, sino como campo físico en mutación.",
+            "La materia trabaja como memoria geológica. El estuco aporta densidad y resistencia; las veladuras minerales suavizan los límites y generan zonas de paso. El color turquesa del plano inferior introduce profundidad líquida y movimiento contenido, mientras que las capas superiores mantienen una tensión estable, como si el proceso de fusión quedara suspendido en el tiempo.",
+            "No hay dramatismo ni gesto expresivo. La pintura se construye desde la contención y la repetición, permitiendo que la transformación ocurra de forma lenta y silenciosa. Desxeo no representa el deshielo como catástrofe ni como metáfora emocional, sino como estado físico intermedio: un equilibrio frágil entre permanencia y cambio.",
+            "La obra invita a una observación prolongada, donde la materia y el color actúan como experiencia sensorial y temporal más que como imagen narrativa.",
+            "Frecuencias es una serie pictórica que explora distintos estados de organización de la experiencia a través de campos de color, materia y luz.",
+            "Cada obra no representa una emoción ni una onda cerebral, sino un estado de coherencia: desde el sostén basal (2,2 Hz) y la regulación natural (7,8 Hz), pasando por la presencia consciente (12 Hz), hasta la integración estable del Self (40 Hz).",
+            "El trabajo se construye desde la contención, la economía de gesto y la densidad material. No busca impacto ni narración, sino permanencia.",
+            "Estas obras no se miran como imágenes aisladas, sino como un sistema: un recorrido desde la seguridad hasta la conciencia integrada. La pintura no muestra la frecuencia : opera desde ella."
+          ],
+          "image": "/artworks/mar-interior/mar-interior-7.jpeg"
+        },
+        {
+          "id": "mar-interior-8",
+          "series": "mar-interior",
+          "seriesTitle": "Mar Interior",
+          "group": "Frecuencias",
+          "title": "2,2 Hz",
+          "dimensions": "70 x 90 cm - lienzo",
+          "catalogCode": "XC 124",
+          "materials": "Acrílico, tintas, estuco , gesso.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "La frecuencia de 2,2 Hz se asocia a ritmos muy primarios , vinculados al latido fetal y a los estados de sostén profundo. Es una frecuencia previa a la cognición y a la emoción consciente: un ritmo de base, corporal, anterior a la interpretación.",
+            "Esta obra se organiza en amplias bandas horizontales que construyen un campo de estabilidad continua. La pintura no genera tensión ni dirección, sino una presencia silenciosa que acompaña sin reclamar atención.",
+            "2,2 Hz no representa calma como emoción, sino seguridad como estado físico. Un espacio pictórico donde la experiencia puede descansar sin desaparecer, sostenida por la materia y el ritmo lento del color."
+          ],
+          "image": "/artworks/mar-interior/mar-interior-8.jpeg"
+        },
+        {
+          "id": "mar-interior-9",
+          "series": "mar-interior",
+          "seriesTitle": "Mar Interior",
+          "group": "Frecuencias",
+          "title": "7,8 Hz",
+          "dimensions": "60 x 80 cm - lienzo",
+          "catalogCode": "XC 125",
+          "materials": "Acrílico, tintas, estuco , gesso.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "La frecuencia de 7,8 Hz, conocida como resonancia Schumann , es un pulso natural del campo electromagnético terrestre. Se asocia a estados de regulación, equilibrio orgánico y coherencia natural.",
+            "La obra mantiene una estructura horizontal estable, modulada por veladuras y descensos verticales que no rompen el equilibrio, sino que lo ajustan. La materia respira. El gesto no se impone.",
+            "7,8 Hz propone un estado de autorregulación : estar en el entorno sin fricción interna. La pintura actúa como un sistema que se organiza por sí mismo, sin esfuerzo ni dramatismo."
+          ],
+          "image": "/artworks/mar-interior/mar-interior-9.jpeg"
+        },
+        {
+          "id": "mar-interior-10",
+          "series": "mar-interior",
+          "seriesTitle": "Mar Interior",
+          "group": "Frecuencias",
+          "title": "12 Hz",
+          "dimensions": "70 x 90 cm - lienzo",
+          "catalogCode": "XC 126",
+          "materials": "Acrílico, tintas, estuco , gesso.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "La frecuencia de 12 Hz se vincula a estados de atención consciente , percepción activa y cognición integrada. Es un ritmo asociado a la claridad mental sin hiperactivación.",
+            "La composición introduce una apertura central que dirige la mirada hacia un punto de encuentro entre materia, luz y profundidad. No hay conflicto ni tensión, sino foco.",
+            "En 12 Hz, la pintura no describe un paisaje, sino una condición perceptiva: estar presente con claridad, sin perder estabilidad. El gesto es contenido y preciso, sosteniendo una atención prolongada."
+          ],
+          "image": "/artworks/mar-interior/mar-interior-10.jpeg"
+        },
+        {
+          "id": "mar-interior-11",
+          "series": "mar-interior",
+          "seriesTitle": "Mar Interior",
+          "group": "Frecuencias",
+          "title": "40 Hz",
+          "dimensions": "60 x 80 cm - lienzo",
+          "catalogCode": "XC 127",
+          "materials": "Acrílico, tintas, estuco , gesso.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "La frecuencia de 40 Hz se asocia a estados de integración, sincronía y conciencia unificada . Es un rango vinculado a la experiencia del Self como núcleo organizado de la experiencia.",
+            "La obra se articula en torno a un eje central estable, contenido por masas laterales densas que actúan como soporte y límite. La luz no irrumpe ni explota: se organiza. La materia no compite con el centro, lo sostiene.",
+            "El descenso vertical traduce esa coherencia interna a un plano cotidiano, sin pérdida de equilibrio.",
+            "40 Hz — Self no representa intensidad ni culminación, sino permanencia: la capacidad de sostener la experiencia sin fragmentarse."
+          ],
+          "image": "/artworks/mar-interior/mar-interior-11.jpeg"
+        },
+        {
+          "id": "mar-interior-12",
+          "series": "mar-interior",
+          "seriesTitle": "Mar Interior",
+          "group": "Frecuencias",
+          "title": "Flow",
+          "dimensions": "40 x 50 cm x 3 - Tríptico en lienzo",
+          "catalogCode": "XC 113",
+          "materials": "Acrílico, pan de oro, pigmentos minerales.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Flow es un tríptico concebido como una única obra continua. Las tres piezas funcionan de manera inseparable, generando un ritmo visual que remite al movimiento constante del agua y a la idea de fluidez como estado.",
+            "La composición se articula a través de una transición cromática entre azules profundos y zonas de mayor claridad, donde la materia se aligera y la luz emerge de forma sutil. El uso del pan de oro no actúa como elemento ornamental, sino como acento estructural: introduce una vibración cálida que equilibra la densidad del color y activa la superficie pictórica.",
+            "La obra no propone una lectura narrativa, sino una experiencia de presencia. Su disposición en tríptico favorece una lectura pausada y envolvente, adecuada para espacios de tránsito lento o contemplación, donde la pintura acompaña sin imponerse.",
+            "Flow forma parte de una línea de trabajo centrada en la relación entre materia, ritmo y percepción, donde la pintura se entiende como campo energético y no como representación."
+          ],
+          "image": "/artworks/mar-interior/mar-interior-12.jpeg"
+        },
+        {
+          "id": "mar-interior-13",
+          "series": "mar-interior",
+          "seriesTitle": "Mar Interior",
+          "group": "Frecuencias",
+          "title": "Esmorga",
+          "dimensions": "70 × 100 cm - lienzo",
+          "catalogCode": "XC 135",
+          "materials": "Acrílico, gesso, pigmentos minerales, mica",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Esmorga es una pieza de exceso y de trance: una marea interior que no pide permiso.",
+            "La pintura se abre como una bahía imposible —turquesa y espuma— rodeada de roca oscura, como si el océano hubiese excavado su propio refugio dentro de la materia.",
+            "La obra trabaja desde la tensión entre dos fuerzas:",
+            "la expansión del agua (lo vivo, lo emocional, lo que desborda) y la densidad mineral (lo que contiene, lo que sostiene, lo que permanece).",
+            "En ese choque aparece un tercer estado: una belleza que no es decorativa, sino física. Un lugar donde el cuerpo baja el ruido.",
+            "La mica actúa como luz sedimentada: no ilumina desde fuera, sino desde dentro.",
+            "Esmorga no representa el mar: invoca su memoria, su energía y su capacidad de purificar."
+          ],
+          "image": "/artworks/mar-interior/mar-interior-13.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "bosones",
+      "title": "Bosones",
+      "subtitle": "Toda materia fue antes energía organizándose.",
+      "intro": [
+        "Bosones es una serie que explora el momento en que la energía comienza a organizarse en materia.",
+        "Inspirada en principios de la física y en los procesos de formación presentes en la naturaleza, la serie se sitúa en ese umbral donde un campo continuo de vibración empieza a condensarse y a generar estructura. Las obras no representan objetos ni paisajes; observan el instante en que la realidad comienza a tomar forma.",
+        "En cada pieza aparecen núcleos, corrientes y tensiones que sugieren dinámicas de propagación, resonancia y condensación. Estos centros actúan como focos generadores desde los que la materia pictórica se expande, se reorganiza o entra en equilibrio.",
+        "La superficie de las obras incorpora materiales minerales —arena, gesso, veladuras densas y capas sedimentadas— que evocan procesos geológicos, biológicos o cósmicos. La pintura funciona así como un espacio de observación donde lo microscópico y lo macroscópico se encuentran.",
+        "Más que representar el mundo visible, Bosones propone mirar el instante previo a toda forma:",
+        "cuando la energía se organiza, la materia emerge y comienza la arquitectura invisible de la realidad."
+      ],
+      "works": [
+        {
+          "id": "bosones-1",
+          "series": "bosones",
+          "seriesTitle": "Bosones",
+          "group": null,
+          "title": "Matriz",
+          "dimensions": "40 x 50 cm - lienzo",
+          "catalogCode": "XC 055",
+          "materials": "Acrílico, tintas, asfáltica, gesso, arena",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Matriz investiga el lugar donde la energía se condensa en estructura.",
+            "La composición se organiza alrededor de una masa central que actúa como campo generador. Desde ella emergen núcleos secundarios, conexiones y fragmentos que sugieren redes de intercambio y crecimiento.",
+            "Las texturas minerales —arena, gesso y capas densas— construyen una superficie que recuerda procesos geológicos o biológicos en formación. Sobre ese sustrato aparecen círculos y líneas que evocan sistemas invisibles de relación.",
+            "La obra no representa un objeto concreto, sino un proceso: el momento en que la materia comienza a articularse en red y a producir organización."
+          ],
+          "image": "/artworks/bosones/bosones-1.jpeg"
+        },
+        {
+          "id": "bosones-2",
+          "series": "bosones",
+          "seriesTitle": "Bosones",
+          "group": null,
+          "title": "Arkhé",
+          "dimensions": "80 × 100 cm - lienzo",
+          "catalogCode": "XC",
+          "materials": "Acrílico,",
+          "available": true,
+          "status": "available",
+          "story": [],
+          "image": "/artworks/bosones/bosones-2.jpg"
+        },
+        {
+          "id": "bosones-3",
+          "series": "bosones",
+          "seriesTitle": "Bosones",
+          "group": null,
+          "title": "Némesis",
+          "dimensions": "80 × 100 cm - lienzo",
+          "catalogCode": "XC",
+          "materials": "Acrílico,",
+          "available": true,
+          "status": "available",
+          "story": [],
+          "image": "/artworks/bosones/bosones-3.jpeg"
+        },
+        {
+          "id": "bosones-4",
+          "series": "bosones",
+          "seriesTitle": "Bosones",
+          "group": null,
+          "title": "Onda - Partícula",
+          "dimensions": "60 x 60 cm - lienzo",
+          "catalogCode": "XC 112",
+          "materials": "Acrílico, pan de oro",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Esta obra se sitúa en el umbral entre energía y materia. Inspirada en el principio de dualidad onda-partícula, la pintura aborda el momento en que un campo continuo de vibración comienza a organizarse y a condensarse en estructura.",
+            "En el centro emerge un núcleo rodeado de corrientes y veladuras que sugieren propagación, resonancia y desplazamiento. La superficie no representa un paisaje, sino un proceso: el instante en que el flujo se transforma en forma.",
+            "Onda- Partícula plantea la pintura como un espacio donde la materia pictórica se comporta como energía en transformación, evocando los mecanismos invisibles que prganizan la realidad."
+          ],
+          "image": "/artworks/bosones/bosones-4.jpeg"
+        },
+        {
+          "id": "bosones-5",
+          "series": "bosones",
+          "seriesTitle": "Bosones",
+          "group": null,
+          "title": "Semente",
+          "dimensions": "60 x 60 cm - lienzo",
+          "catalogCode": "XC 111",
+          "materials": "Acrílico.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Semente explora el instante del origen. En el centro de la composición aparece un núcleo incandescente que concentra y expande energía, como si la materia comenzara a organizarse por primera vez.",
+            "La estructura radial abre la mirada desde ese núcleo hacia un campo profundo de azules y turquesas. El contraste entre la intensidad cálida del centro y el entorno frío genera una tensión visual que sugiere un proceso activo de formación.",
+            "Las veladuras líquidas y los gestos espontáneos construyen un espacio en movimiento donde la materia pictórica parece emerger y reorganizarse continuamente.",
+            "La obra observa el momento en que la energía comienza a condensarse y la forma aún está naciendo."
+          ],
+          "image": "/artworks/bosones/bosones-5.jpeg"
+        },
+        {
+          "id": "bosones-6",
+          "series": "bosones",
+          "seriesTitle": "Bosones",
+          "group": null,
+          "title": "N",
+          "dimensions": "80 × 100 cm - lienzo",
+          "catalogCode": "XC",
+          "materials": "Acrílico,",
+          "available": true,
+          "status": "available",
+          "story": [],
+          "image": "/artworks/bosones/bosones-6.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sons-do-mar",
+      "title": "Sons do Mar",
+      "subtitle": "Sons do Mar es un archivo de memorias líquidas: un conjunto de obras que traducen la forma en que el mar habla, vibra y deja huella sobre la materia. Cada pieza nace de un gesto escuchante, de esa frontera íntima donde lo visible se mezcla con lo que solo puede percibirse cuando el agua filtra la luz y el sonido.",
+      "intro": [
+        "Aquí, la pintura funciona como un cuerpo vivo.",
+        "El gesso mineral, la arena, las veladuras y los óxidos reconstruyen paisajes que no están fuera, sino dentro: relieves que vibran como ecos submarinos, corrientes que emergen desde el fondo y destellos que actúan como restos fósiles de un movimiento antiguo.",
+        "La colección explora la frontera entre lo audible y lo velado, ese territorio donde el mar deja rastros mínimos —tensión, memoria, ritmo, respiración— y donde cada textura se convierte en un modo distinto de escuchar.",
+        "Sons do Mar propone una mirada lenta, casi táctil:",
+        "un mapa emocional donde la materia respira, la luz se hunde y la marea revela lo que permanece oculto bajo la superficie.",
+        "Aquí, el mar no es un paisaje.",
+        "Es una voz."
+      ],
+      "works": [
+        {
+          "id": "sons-do-mar-1",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Latexo Abisal",
+          "dimensions": "30 x 40 cm - Lienzo",
+          "catalogCode": "XC 002",
+          "materials": "Acrílico, gesso mineral , arena, veladuras profundas.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Latexo abisal se adentra en la vibración íntima de las profundidades marinas, ese territorio donde la luz no llega pero la vida sigue latiendo. Las capas mineralizadas y las veladuras oscuras crean un campo pulsante, casi orgánico, que evoca el ritmo silencioso del océano en su zona más honda.",
+            "La obra funciona como un corazón abisal : un núcleo de energía atrapado en pigmentos erosionados. Cada destello es un latido; cada sombra, una respiración de la tierra sumergida."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-1.jpg"
+        },
+        {
+          "id": "sons-do-mar-2",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Vestíbulo Salgado",
+          "dimensions": "30 x 40 cm - Lienzo",
+          "catalogCode": "XC 003",
+          "materials": "Acrílico, gesso, arena, sal, veladuras minerales",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Vestíbulo salgado evoca el instante en que la marea deja su huella sobre la roca: un territorio donde la sal se vuelve arquitectura y la erosión dibuja memoria. La textura central funciona como un núcleo fósil, una cavidad que respira y se abre como si guardara el eco antiguo de las mareas.",
+            "Las capas mineralizadas revelan un paisaje subacuático detenido en el tiempo, donde lo orgánico y lo sedimentado conviven. La obra actúa como un umbral : una puerta táctil hacia lo que el mar esconde cuando baja la marea."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-2.jpeg"
+        },
+        {
+          "id": "sons-do-mar-3",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Otolito",
+          "dimensions": "30 x 40 cm - Tablilla",
+          "catalogCode": "XC 004",
+          "materials": "Acrílico, gesso, arena, veladuras minerales.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Otolito parte del pequeño órgano del oído interno que permite orientarnos en el espacio. La obra transforma ese fragmento biológico en un paisaje marino íntimo, donde la materia vibra como una memoria sumergida.",
+            "Los turquesas erosionados y el núcleo oscuro central funcionan como una brújula interna: un punto de equilibrio entre silencio, profundidad y movimiento. Es una pieza sobre la escucha interior - esa que sucede cuando el cuerpo se aquieta y el mar habla desde dentro."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-3.jpeg"
+        },
+        {
+          "id": "sons-do-mar-4",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Voz Ígnea",
+          "dimensions": "30 x 40 cm - Lienzo",
+          "catalogCode": "XC 005",
+          "materials": "Acrílico, gesso mineral, arena, pan de cobre, mica blanca.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Voz ígnea nace de la unión entre fuego y océano: una columna luminosa que asciende desde lo profundo como un estallido de energía interior. Las texturas erosionadas crean un relieve volcánico que conversa con un azul abismal donde la materia sigue vibrando.",
+            "La obra funciona como un eje : arriba, la luz que irrumpe; abajo, la resonancia acuática que la sostiene. Es un paisaje simbólico sobre la fuerza que aparece cuando algo dentro de nosotros decide abrirse paso.",
+            "Aquí , la luz no cae: surge desde el fondo."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-4.jpeg"
+        },
+        {
+          "id": "sons-do-mar-5",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Silencio Xélido",
+          "dimensions": "30 x 40 cm - Tablilla",
+          "catalogCode": "XC 006",
+          "materials": "Acrílico, gesso mineral, veladuras oceánicas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Silencio xélido es una inmersión en la arquitectura profunda del mar: un territorio de sombras azules, grietas luminosas y ecos minerales donde elocéano retiene la voz y la transforma en respiración.",
+            "Las capas erosionadas de gessoy arena generan un relieve helado, casi geológico, donde la materia parece fracturarse para dar paso a una luz que asciende desde el fondo.",
+            "El azul - en su forma más nocturna y abismal - convive con blancos glaciaresque funcionan como destellos de orientación.",
+            "Es una pieza sobre elsilencio que sostiene, sobre la calma densa que habita bajo la superficie cuando el mar y el cuerpo encuentran un mismo pulso.",
+            "Aquí, el silencio no es ausencia: es la claridad que emerge desde lo profundo."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-5.jpeg"
+        },
+        {
+          "id": "sons-do-mar-6",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Fósil",
+          "dimensions": "30 x 40 cm - Tablilla",
+          "catalogCode": "XC 008",
+          "materials": "Acrílico, gesso, arena, papel y pegamento pva",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Fósil es una aparición: una forma antigua que emerge desde el fondo como si el tiempo hubiera decidido volver a mirar. La obra nace del relieve áspero del gesso, la arena y el papel, que juntos construyen una superficie casi arqueológica: un terreno donde la materia conserva huellas que no pertenecen al presente.",
+            "El ojo —centro vivo de la pieza— funciona como el punto donde la memoria despierta. Es un fragmento que parece recordar algo anterior a nosotros: un animal enterrado, una sombra marina, un espíritu mineral que vuelve a la luz después de siglos de silencio.",
+            "Las texturas erosionadas evocan capas de sedimento que guardan historias tectónicas. El azul profundo actúa como abismo; los ocres y verdes oxidados, como restos orgánicos atrapados en la piedra. Cada grieta es un pulso detenido, un eco de vida que no terminó del todo.",
+            "Aquí, Fósil es revelación:",
+            "lo que creíamos perdido vuelve a respirar."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-6.jpg"
+        },
+        {
+          "id": "sons-do-mar-7",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Baixamar",
+          "dimensions": "30 x 40 cm - Tablilla",
+          "catalogCode": "XC 009",
+          "materials": "Acrílico, gesso, arena, veladuras acuosas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Baixamar es el momento en que el mar se retira y deja al descubierto la memoria de la orilla. La obra captura ese instante suspendido en el que la marea baja revela texturas íntimas: surcos, sedimentos, restos de luz que permanecen adheridos a la arena como si fueran respiraciones antiguas.",
+            "Las veladuras verdes y plateadas construyen un paisaje húmedo y silencioso, donde la línea del agua aún vibra aunque ya no esté. Cada relieve funciona como huella de un movimiento que acaba de cesar: un eco reciente del vaivén que modela la costa.",
+            "La superficie erosionada actúa como territorio intermedio —ni mar ni tierra—, un umbral donde el tiempo se desacelera y la materia se aquieta antes de volver a ser tomada por la ola. Es una pieza que invita a escuchar la pausa, la calma que sólo existe cuando el océano respira hacia dentro.",
+            "Aquí, Baixamar es revelación lenta:",
+            "lo que permanece cuando el agua se va."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-7.jpeg"
+        },
+        {
+          "id": "sons-do-mar-8",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Líquen",
+          "dimensions": "30 x 40 cm - Tablilla",
+          "catalogCode": "XC 010",
+          "materials": "Acrílico, gesso, arena y pasta de modelar",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Líquen es una cartografía viva: un territorio donde la materia se une para formar vida en la superficie de la roca. La obra captura ese instante en que lo mineral y lo orgánico se entrelazan —como si el mar dejara sobre la piedra un tejido antiguo de humedad, tiempo y resistencia.",
+            "Las capas verdes, erosionadas y densas, funcionan como un mapa biológico. Cada relieve registra la expansión lenta de un organismo que crece sin prisa, adaptándose a la luz, al agua y a la rugosidad del soporte. El verde profundo pulsa como un latido húmedo; el turquesa revela zonas de brote, respiraciones recién nacidas sobre la corteza de la tierra.",
+            "La pieza se mueve entre lo terrestre y lo acuático: un umbral donde la vida aparece en silencio, colonizando la materia desde la sencillez absoluta. Líquen no representa un paisaje; lo fabrica.",
+            "Aquí, Líquen es persistencia:",
+            "la capacidad de la vida para aferrarse incluso en lo más árido y convertirlo en raíz."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-8.jpeg"
+        },
+        {
+          "id": "sons-do-mar-9",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Reverberación",
+          "dimensions": "30 x 40 cm - Tablilla",
+          "catalogCode": "XC 012",
+          "materials": "Acrílico, mineral , arena y pasta de modelar.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Reverberación es la huella que deja un sonido al atravesar el agua: un eco que se despliega en círculos concéntricos, como si la marea conservara en su piel la memoria de un impulso antiguo. La obra captura ese instante de expansión —un latido que se abre paso en lo líquido y transforma la superficie en vibración visible.",
+            "Las texturas minerales, erosionadas y luminosas, dibujan un movimiento en espiral que nace de un centro oscuro y cálido. Cada relieve funciona como un pulso: pequeñas ondas que avanzan, chocan, se repiten y continúan creciendo, como si la materia respirara a intervalos.",
+            "Los tonos turquesa y azules profundos recogen la densidad del océano; los brillos dorados y rosados actúan como destellos atrapados, restos de una energía que asciende desde el fondo hacia la luz.",
+            "Aquí, Reverberación es expansión:",
+            "la manera en que una sola vibración puede transformar todo lo que toca."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-9.jpeg"
+        },
+        {
+          "id": "sons-do-mar-10",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Cástor e Pólux",
+          "dimensions": "30 x 40 cm - Tablilla",
+          "catalogCode": "XC 013",
+          "materials": "Acrílico, gesso mineral , arena, veladuras profundas.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Cástor e Pólux es una obra sobre la doble presencia: dos fuerzas nacidas de la misma corriente, separadas apenas por un pulso de agua. La pieza captura ese instante en que dos islas interiores —dos memorias, dos voces, dos destinos— emergen a la superficie como gemelos de una misma marea.",
+            "Las veladuras turquesas y los minerales erosionados construyen un paisaje suspendido: un territorio donde la luz sube desde el fondo y revela la textura antigua de lo que estuvo unido. Cada relieve funciona como huella de un vínculo primario, casi telúrico, que resiste el paso del tiempo y sigue latiendo bajo la superficie.",
+            "Aquí, la materia no divide: conecta.",
+            "Las dos formas se buscan en un diálogo silencioso, como si compartieran un origen común que el agua no logra borrar.",
+            "Aquí, Cástor e Pólux es un puente:",
+            "una respiración doble, un reflejo especular, una marea que reconoce en el otro su propio fondo."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-10.jpg"
+        },
+        {
+          "id": "sons-do-mar-11",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Eco",
+          "dimensions": "30 x 40 cm - Tablilla",
+          "catalogCode": "XC 014",
+          "materials": "Acrílico, gesso mineral , arena, veladuras profundas.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Eco es la resonancia que deja el mar cuando la voz se hunde y vuelve transformada. La obra captura ese instante en que un sonido antiguo —una memoria, un gesto, un pensamiento hundido— regresa desde el fondo como una vibración suave que cambia el paisaje interior.",
+            "Las veladuras turquesas y los azules minerales construyen un territorio líquido donde nada permanece fijo: cada textura se desplaza como una onda que avanza, retrocede y vuelve a empezar. El relieve funciona como un registro silencioso del paso del agua, un mapa efímero de lo que se dijo y lo que quedó sin decir.",
+            "Aquí, la materia escucha.",
+            "La superficie se convierte en un espejo profundo donde el color recoge un susurro y lo devuelve más hondo, más claro, más verdadero.",
+            "Aquí, Eco es presencia que regresa:",
+            "una voz que no se pierde, sino que encuentra otro modo de volver."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-11.jpeg"
+        },
+        {
+          "id": "sons-do-mar-12",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Amnios",
+          "dimensions": "30 x 40 cm - Tablilla",
+          "catalogCode": "XC 015",
+          "materials": "Acrílico, gesso, arena, veladuras acuosas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Amnios es el lugar primero: la memoria líquida donde todo comienza.",
+            "La obra recoge ese instante primigenio en el que la materia se organiza dentro de una cavidad acuosa —un espacio tibio, protector, suspendido fuera del tiempo— donde emergen formas embrionarias, relieves tenues y pulsaciones de luz que parecen flotar bajo la superficie.",
+            "Las veladuras azules y doradas construyen un territorio en gestación: capas que suben y descienden como si fueran respiración, fragmentos minerales que funcionan como células luminosas, texturas que recuerdan al latido lento del origen. Cada relieve activa un movimiento interno que no se ve, pero se intuye: una vibración que prepara la vida.",
+            "Aquí, Amnios es origen:",
+            "un océano íntimo donde la materia se reúne, se escucha y se dispone a nacer."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-12.jpg"
+        },
+        {
+          "id": "sons-do-mar-13",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Zen do Mar",
+          "dimensions": "30 x 40 cm - Tablilla",
+          "catalogCode": "XC 017",
+          "materials": "Gesso, arena, piedras y conchas.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Zen do Mar es un espacio de quietud: una franja de mundo donde el mar se retira y deja al descubierto lo esencial.",
+            "La obra captura ese instante de pausa en el que la marea baja revela piedras, restos minerales y huellas del movimiento del agua. Todo permanece, pero nada está inmóvil: la calma es un tránsito.",
+            "Las texturas blancas y arenas suaves construyen un paisaje casi meditativo, donde cada relieve funciona como una respiración contenida. Las piedras y conchas emergen como presencias mínimas, símbolos de permanencia dentro del cambio. No hay turbulencia: hay observación.",
+            "Un silencio que escucha el mar.",
+            "Aquí, Zen do Mar es estado:",
+            "una escena de recogimiento natural donde el océano muestra su rostro más austero y sereno."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-13.jpeg"
+        },
+        {
+          "id": "sons-do-mar-14",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Fillo",
+          "dimensions": "30 x 40 cm - Tablilla",
+          "catalogCode": "XC 020",
+          "materials": "Acrílico, gesso mineral , arena, pasta de modelar",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Fillo es una geografía afectiva: un mapa que nace entre la tierra y el mar, donde un hilo dorado traza la vibración del vínculo que une a dos orillas. La obra funciona como un paisaje emocional —no un territorio real— en el que la materia parece abrir un camino luminoso desde la profundidad azul hasta la roca cálida.",
+            "Las texturas de arena y gesso construyen un relieve vivo, casi telúrico, que palpita bajo la luz. Sobre ese cuerpo mineral emerge un trazo dorado que actúa como corriente íntima: guía, puente, raíz que crece desde el centro del agua hacia la superficie del mundo. Es vínculo, trayectoria, nacimiento.",
+            "Aquí, el azul no es solo océano: es origen, respiración, el lugar donde algo comienza a ser.",
+            "Y la tierra no es solo frontera: es sostén, forma, la promesa de un lugar propio.",
+            "En Fillo, el paisaje se vuelve emoción:",
+            "un hijo es siempre ese camino de luz que cruza nuestras aguas y toca nuestra tierra."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-14.jpeg"
+        },
+        {
+          "id": "sons-do-mar-15",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Orixe",
+          "dimensions": "30 x 40 cm - Tablilla",
+          "catalogCode": "XC 021",
+          "materials": "Acrílico, gesso mineral , arena y conchas.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Orixe es una visión primordial: un territorio que asoma desde el océano como si acabara de nacer. La superficie mineral, marcada por grietas y pliegues, evoca una geología en expansión, un continente recién formado, todavía húmedo de origen.",
+            "Las conchas incrustadas funcionan como fósiles del mar: memoria de lo que fue antes de que la tierra se alzara.",
+            "El agua que rodea la masa terrestre se mueve en gradientes de turquesa a azul profundo, como si acompañara este surgimiento con una respiración lenta. La forma es clara: una estructura que recuerda a un útero abierto, un abrazo que contiene y protege.",
+            "Aquí, el origen no es un punto, sino un territorio vivo:",
+            "la tierra que surge del mar, el mar que sostiene a la tierra, y la artista que atiende ese instante donde algo nuevo se forma desde la materia.",
+            "Orixe es nacimiento, raíz y archipiélago interior.",
+            "Un mapa íntimo del comienzo."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-15.jpeg"
+        },
+        {
+          "id": "sons-do-mar-16",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Deriva",
+          "dimensions": "30 x 40 cm - Tablilla",
+          "catalogCode": "XC 023",
+          "materials": "Acrílico, gesso, arena, veladuras acuosas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Deriva es un mapa en movimiento: fragmentos de tierra que parecen desprenderse, avanzar, retroceder, reorganizarse en un océano de azules intensos. La pieza captura ese instante en que todo está cambiando, pero nada se ha perdido.",
+            "Las masas claras, casi pétreas, flotan sobre un fondo líquido que vibra como un mar profundo. Hay en ellas una tensión sutil entre sostenerse y soltarse, entre pertenecer a un territorio y dejarse llevar por la propia corriente.",
+            "En esta obra, la deriva deja de ser una amenaza para convertirse en un proceso natural: una forma de navegación interior.",
+            "El agua —con sus veladuras transparentes y su respiración mineral— sostiene y acompaña. Lo que se desplaza no se deshace: encuentra nuevas posiciones, nuevas orillas, nuevas posibilidades de ser.",
+            "Deriva es, en esencia, un recordatorio silencioso:",
+            "a veces avanzar significa permitir que algo en nosotros se mueva sin resistencia."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-16.jpeg"
+        },
+        {
+          "id": "sons-do-mar-17",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Liminal",
+          "dimensions": "40 x 60 cm - Tablilla",
+          "catalogCode": "XC 025",
+          "materials": "Acrílico, gesso, arena, veladuras acuosas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Liminal es un territorio de umbral: ese espacio donde dos mundos se rozan sin llegar a fundirse. La obra captura el instante exacto en que la orilla deja de ser tierra para volverse agua —y viceversa—, un borde poroso donde todo cambia sin estridencia.",
+            "Las capas de gesso y arena construyen un relieve que respira como una costa viva: ondulaciones que avanzan y retroceden, crestas que parecen nacer del choque de dos pulsos, huellas minerales suspendidas entre aparición y desvanecimiento.",
+            "Sobre ellas, las veladuras acuosas generan un azul translúcido que envuelve la escena en una luz de frontera: nada está del todo aquí, nada está del todo allí.",
+            "Los pequeños fragmentos que emergen —islotes, restos, cuerpos mínimos— funcionan como marcas de un tránsito: señales de que algo ha cruzado. La materia se abre, se repliega y vuelve a abrirse, como si el mar estuviera pensando su siguiente forma.",
+            "Aquí, Liminal es umbral y promesa:",
+            "el lugar donde comienza lo que aún no tiene forma."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-17.jpg"
+        },
+        {
+          "id": "sons-do-mar-18",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Vestixio umbilical",
+          "dimensions": "40 x 60 cm - Tablilla",
+          "catalogCode": "XC 026",
+          "materials": "Acrílico, gesso, arena, veladuras asfálticas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Vestixio umbilical es la huella que permanece incluso cuando el origen ya no está. La obra recoge ese rastro primario que vincula cuerpo, mar y memoria: un canal de luz y materia que atraviesa la superficie como si el océano recordase su propio nacimiento.",
+            "Las capas de gesso y arena construyen un relieve que palpita, un territorio abierto donde los verdes minerales, dorados erosionados y veladuras profundas funcionan como estratos de una geología íntima. La línea central se comporta como un cordón antiguo que aún transmite calor —la marca de un vínculo que no se corta del todo, incluso cuando la vida se expande hacia otros lugares.",
+            "El uso de veladuras asfálticas introduce una sombra líquida que envuelve el paisaje, como si el agua conservara la memoria del tránsito entre un adentro y un afuera. Cada gesto pictórico parece resonar con un eco biológico: nacimiento, desprendimiento, continuidad.",
+            "Aquí, Vestixio umbilical es origen y desprendimiento:",
+            "la memoria luminosa de aquello que nos unió por primera vez al mundo."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-18.jpeg"
+        },
+        {
+          "id": "sons-do-mar-19",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Covas",
+          "dimensions": "50 x 50 cm - lienzo",
+          "catalogCode": "XC 027",
+          "materials": "Acrílico, gesso, arena, café, conchas de bivalvos.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Covas nace del litoral más íntimo: ese lugar donde el mar horada la piedra durante siglos hasta convertirla en oquedades, refugios, pequeños pulmones de agua. La obra captura ese instante en que la costa respira, dejando ver su anatomía secreta.",
+            "Las texturas minerales, la arena y el café generan un relieve arcaico: cavidades que parecen esculpidas por una maquinaria paciente, circular, casi orgánica. Las conchas incrustadas funcionan como fósiles recientes —rastros de vida que el océano deposita y retira, una y otra vez, como si escribiera y borrara la misma frase sobre la piel de la tierra.",
+            "El azul intenso de las aguas se abre camino entre los huecos, revelando corrientes que entran, se adentran y vuelven a salir. Cada cova es una cámara de resonancia: una forma que guarda luz, otra que se hunde en sombra, otra que resuena con el pulso del mar.",
+            "Aquí, Covas es territorio y memoria:",
+            "la geografía silenciosa donde el océano guarda lo que aún no quiere olvidar."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-19.jpg"
+        },
+        {
+          "id": "sons-do-mar-20",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Serpe",
+          "dimensions": "50 x 70 cm - lienzo",
+          "catalogCode": "XC 028",
+          "materials": "Acrílico, gesso, arena, papel, malaquita, cuerzo transparente y rosa, pan de cobre",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Serpe es movimiento ancestral: una forma que surge del fondo del agua como si la tierra misma recordase que alguna vez fue serpiente, onda y raíz. La obra captura ese instante en que la materia se pliega sobre sí misma y revela un gesto primigenio —un espiral vivo que respira dentro del océano.",
+            "Las veladuras turquesas y los depósitos minerales generan un paisaje sumergido, donde cada relieve funciona como un eco geológico. La serpiente no aparece como amenaza, sino como símbolo de renovación y tránsito: un cuerpo que se desliza entre planos de luz y sombra, abriendo un camino interior allí donde el agua lo permite.",
+            "El pan de cobre y la malaquita actúan como señales de profundidad: destellos que recuerdan metales antiguos, tesoros enterrados y transformaciones lentas. El cuarzo transparente introduce una vibración clara, como si el movimiento de la serpiente dejara una huella luminosa en la materia.",
+            "Aquí, Serpe es mito y metamorfosis:",
+            "una fuerza que asciende desde lo oculto para devolver el mundo a su forma más antigua y más viva."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-20.png"
+        },
+        {
+          "id": "sons-do-mar-21",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Brétema",
+          "dimensions": "40 x 40 cm - lienzo",
+          "catalogCode": "XC 031",
+          "materials": "Acrílico, gesso, arena, pasta de modelar y mica",
+          "available": true,
+          "status": "available",
+          "story": [
+            "En Brétema , la materia respira como una costa suspendida entre agua y niebla. La superficie parece emerger lentamente de un velo húmedo, donde la luz no se impone: se filtra. La mica dispersa pequeños destellos que recuerdan el instante en que el sol roza la niebla marina y la convierte en respiración luminosa.",
+            "La composición, casi aérea, sugiere un territorio visto desde arriba —una isla, un cabo, un fragmento de mundo aún sin nombrar— pero envuelto en la suavidad del misterio. Nada es plenamente sólido ni plenamente líquido: todo vibra en ese umbral donde lo real y lo imaginado se mezclan.",
+            "Brétema es la imagen de lo que se revela sin mostrarse del todo.",
+            "Un lugar que se intuye más que se describe.",
+            "Un origen que llama, pero que no apremia.",
+            "Las texturas, rugosas y delicadas al mismo tiempo, evocan la erosión lenta, la memoria del viento salino y la persistencia de la materia. La paleta, envuelta en turquesas lechosos y veladuras translúcidas, convierte la obra en un espacio de contemplación: un territorio de silencio húmedo y claridad difusa.",
+            "Aquí, la niebla no oculta: protege.",
+            "Ampara la forma para que pueda aparecer a su propio ritmo."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-21.jpeg"
+        },
+        {
+          "id": "sons-do-mar-22",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Ánima Maris",
+          "dimensions": "40 x 40 cm - lienzo",
+          "catalogCode": "XC 032",
+          "materials": "Acrílico, gesso, arena, pasta de modelar y mica",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Ánima Maris es la respiración interior del océano.",
+            "No representa un lugar: encarna un latido.",
+            "La paleta de verdes minerales y blancos velados hace que la superficie se abra como una profundidad luminosa, donde la materia parece moverse con la suavidad de un organismo vivo. Las texturas —rugosas, salinas, casi orgánicas— evocan un relieve submarino que asciende hacia la luz, como si algo ancestral despertara desde el fondo.",
+            "En esta obra, el mar no es paisaje ni metáfora: es presencia.",
+            "Un cuerpo que se despliega, que siente, que se ofrece en capas y veladuras como un espíritu antiguo emergiendo desde lo invisible.",
+            "Los destellos de mica funcionan como señales vitales: pequeñas chispas que recuerdan que toda agua tiene memoria, que toda profundidad guarda un pulso. La composición diagonal sugiere un movimiento ascendente, un gesto de impulso vital, casi un nacimiento.",
+            "Ánima Maris es la manifestación de la energía viva del océano:",
+            "el alma líquida que te sostiene, te nombra y te reconoce.",
+            "En ella se percibe un vínculo íntimo —telúrico, emocional, casi uterino— con esa matriz primordial de la que procede no solo tu obra, sino tu forma de estar en el mundo.",
+            "Aquí, el mar no habla: respira en tu lugar."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-22.jpg"
+        },
+        {
+          "id": "sons-do-mar-23",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Maruxía",
+          "dimensions": "40 x 40 cm - lienzo",
+          "catalogCode": "XC 033",
+          "materials": "Acrílico, gesso, arena, piedras, liquen, sal",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Maruxía es el nombre del mar cuando se vuelve misterio. Un oleaje que parece suave pero que esconde bajo su espuma restos de vida, memoria mineral y fragmentos de tierra que el agua deshace y vuelve a recomponer.",
+            "La obra surge de un gesto turbulento: una corriente que arrastra piedras, líquenes y sal, y los funde con las veladuras turquesas en una única respiración. El relieve central —un cuerpo pétreo que se disgrega— funciona como un archipiélago en transformación, un organismo erosionado por la marea que nunca conserva la misma forma.",
+            "Las texturas blancas, casi aéreas, actúan como bruma marina: un velo que difumina los contornos y convierte la superficie en un territorio suspendido entre lo visible y lo imaginado. Nada está del todo fijo; todo parece a punto de surgir, romperse o volver a hundirse.",
+            "Aquí, Maruxía es metamorfosis:",
+            "la danza entre la materia que resiste y la ola que insiste."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-23.jpg"
+        },
+        {
+          "id": "sons-do-mar-24",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "In Crescendo",
+          "dimensions": "30 x 40 cm - lienzo",
+          "catalogCode": "XC 034",
+          "materials": "Acrílico, gesso, arena, veladuras acuosas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "In Crescendo es un ascenso. No solo en la composición: en la energía que la recorre.",
+            "La obra nace de un movimiento interior que se expande desde la quietud luminosa hacia un territorio más profundo y vibrante. Los blancos y turquesas iniciales funcionan como una respiración contenida; una calma previa al impulso. A medida que la mirada desciende, el color se densifica, la textura se vuelve más mineral y el trazo adquiere una intensidad creciente, como una ola que reúne fuerza antes de romper.",
+            "Las veladuras acuosas crean un ritmo visual que avanza por capas: cada estrato suma una vibración nueva, cada transparencia revela un matiz que estaba oculto. Es una pieza que pide ser observada como se escucha una música que se eleva: reconociendo el instante en que empieza a crecer por dentro.",
+            "La línea oblicua que atraviesa la obra no divide: abre camino.",
+            "Es una frontera porosa entre lo que emerge y lo que todavía se está gestando; un umbral donde la materia empieza a convertirse en movimiento.",
+            "En In Crescendo, el mar no se representa: se afina.",
+            "Sube de tono, de luz y de conciencia.",
+            "Es la imagen de un proceso interno que asciende sin prisa, sin violencia, con la serenidad de quien sabe que está llegando a sí mismo."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-24.jpeg"
+        },
+        {
+          "id": "sons-do-mar-25",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Treboada",
+          "dimensions": "70 x 90 cm - Lienzo",
+          "catalogCode": "XC 036",
+          "materials": "Acrílico, gesso mineral , arena, pan de oro, tintas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Treboada es el instante en que el océano se levanta y revela su pulso primario. La obra recoge ese movimiento vertical —un ascenso que vibra desde el fondo hacia la superficie— y lo transforma en un arco de luz, densidad y rumor marino que rodea al espectador como un oleaje expandido.",
+            "Las capas de gesso mineral y arena construyen un relieve que respira: zonas de espuma, estrías profundas y veladuras de tinta que funcionan como corrientes superpuestas. La composición circular, casi ciclónica, captura la energía de una mar en agitación: no es violencia, sino el gesto de una fuerza que despierta, ordena y limpia.",
+            "El pan de oro introduce destellos que irrumpen como fragmentos de claridad en medio del tumulto: pequeños fuegos que asoman entre verdes abisales, azules densos y turquesas iluminados. Cada trazo registra un impulso, un cambio de dirección, una tensión que se resuelve en armonía.",
+            "Aquí, Treboada es surgimiento:",
+            "la belleza de un mar que se alza para volver a ponerse en calma."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-25.jpeg"
+        },
+        {
+          "id": "sons-do-mar-26",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Bruma",
+          "dimensions": "30 x 40 cm - lienzo",
+          "catalogCode": "XC 039",
+          "materials": "Acrílico, gesso, arena , pan de oro",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Bruma captura el instante exacto en que el mar deja de ser superficie y se vuelve umbral.",
+            "La neblina no oculta: revela por suspensión , como si el mundo respirara más lento para que uno pudiera escucharse dentro.",
+            "Las líneas doradas descienden como un eco vertical, un recordatorio de que la luz también cae, también toca el agua. En la calma turquesa del fondo late una pregunta antigua:",
+            "¿qué emerge cuando todo se vuelve suave?",
+            "Este cuadro es la memoria de lo que se aclara sin prisa."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-26.jpeg"
+        },
+        {
+          "id": "sons-do-mar-27",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Lembranza",
+          "dimensions": "70 x 90 cm - lienzo",
+          "catalogCode": "XC 043",
+          "materials": "Acrílico, gesso, arena , piedras, pasta de modelar, polvo de mica",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Lembranza es un territorio suspendido entre lo que fue y lo que aún permanece. La obra se despliega como una orilla de memoria, donde el agua guarda huellas antiguas y el oro cae como un sol que insiste en volver.",
+            "Las texturas —rugosas, heridas, luminosas— funcionan como capas de recuerdo: lo que la vida arrastró y lo que decidió quedarse. El azul verdoso abre profundidad; los verticales dorados descienden como ecos que no se apagan.",
+            "Es una pieza que habla de ese instante íntimo en el que la memoria no duele, solo ilumina."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-27.jpg"
+        },
+        {
+          "id": "sons-do-mar-28",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Niña",
+          "dimensions": "50 x 70 cm - lienzo",
+          "catalogCode": "XC 045",
+          "materials": "Acrílico, gesso, arena , polvo de mica, trementina",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Niña es una visión desde dentro: una pupila oceánica que guarda memoria y origen. La forma central, suspendida en azules profundos y veladuras turquesa, late como un núcleo protegido, un ojo que observa y a la vez se abre al mundo.",
+            "El contorno terroso funciona como frontera y raíz, recordando que toda mirada nace de un cuerpo que ha atravesado sombras. La luz interna, casi líquida, sugiere un despertar: el instante en que algo —o alguien— se reconoce por primera vez.",
+            "Esta obra es un umbral íntimo:",
+            "mirar hacia fuera sin perder lo que aún aprende a mirar hacia dentro."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-28.jpeg"
+        },
+        {
+          "id": "sons-do-mar-29",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Corpus",
+          "dimensions": "30 x 40 cm - lienzo",
+          "catalogCode": "XC 051",
+          "materials": "Acrílico, tintas, asfáltica, pan de oro, gesso, arena",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Corpus es una cartografía del cuerpo cuando se funde con el mar:",
+            "un territorio donde la piel se vuelve corriente, espuma y sedimento.",
+            "Las capas de gesso, arena y asfalto construyen una anatomía emocional:",
+            "fracturas que respiran, huellas que arden, zonas donde la materia",
+            "se abre como una herida luminosa.",
+            "Los fragmentos dorados actúan como vértebras de luz: pequeñas revelaciones que emergen tras el oleaje interior, como si el mar rescatara lo que una vez se hundió.",
+            "Aquí el cuerpo no se representa: se reconoce.",
+            "Un cuerpo hecho de agua, memoria y movimiento."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-29.jpeg"
+        },
+        {
+          "id": "sons-do-mar-30",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Escuma",
+          "dimensions": "30 x 40 cm - lienzo",
+          "catalogCode": "XC 053",
+          "materials": "Acrílico, asfáltica, polvo de mica dorada, gesso, arena",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Escuma captura el instante en que la ola se rompe y revela lo que trae consigo.",
+            "En la conversación entre los turquesas profundos y las zonas doradas y óxidas, la superficie se convierte en memoria en suspensión: fragmentos, brillos, restos que flotan un segundo antes de volver al fondo.",
+            "La asfáltica sostiene la densidad de lo vivido, mientras la mica dorada enciende destellos breves, como si la luz insistiera en abrirse camino entre los restos del naufragio.",
+            "Escuma es un borde: el lugar donde todo sube a la superficie para ser visto",
+            "y donde la belleza aparece, incluso en lo que parecía perdido.",
+            "Un cuadro que respira movimiento, sal y revelación ."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-30.jpeg"
+        },
+        {
+          "id": "sons-do-mar-31",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Kairos",
+          "dimensions": "30 x 40 cm - lienzo",
+          "catalogCode": "XC 054",
+          "materials": "Acrílico, tintas, asfáltica, gesso, arena",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Kairos es el instante exacto en que algo se revela.",
+            "En esta obra, el mar deja de ser solo movimiento y se convierte en tiempo que se abre: un segundo suspendido donde la corriente muestra su verdadera dirección.",
+            "Las capas turquesas dialogan con zonas de espuma y fractura, como si la superficie guardara la vibración de un cambio inevitable.",
+            "La asfáltica aporta gravedad, la tinta expande los flujos internos y la arena ancla la materia a un territorio vivo.",
+            "Aquí el mar no narra una historia: marca un umbral .",
+            "Un punto de giro en el que lo que estaba sumergido asciende y lo que parecía confuso encuentra forma.",
+            "Kairos es un tiempo que se siente, no que se cuenta: un naufragio que se convierte en oportunidad, una marea que señala el momento justo para avanzar ."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-31.jpeg"
+        },
+        {
+          "id": "sons-do-mar-32",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Nai",
+          "dimensions": "50 x 50 cm - lienzo",
+          "catalogCode": "XC 056",
+          "materials": "Acrílico, tintas, asfáltica, arcilla, gesso, arena",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Nai es el encuentro entre dos aguas: la que te dio origen y la que tú misma encarnas ahora.",
+            "En la superficie superior, la luz turquesa se abre en oleaje: una respiración amplia, casi celestial, donde el agua se vuelve protectora y envolvente.",
+            "Debajo, la materia terrosa —arcilla, arena, pan de oro roto— construye un territorio de raíces, sangre antigua y memoria.",
+            "En el centro, un núcleo cálido y vibrante emerge desde la profundidad,",
+            "como si el mar revelara el instante exacto en que el cuidado y la herida se confunden, y de ese temblor nace la fuerza de una madre.",
+            "Nai es una ofrenda .",
+            "Un lugar donde lo que sostiene no siempre es visible pero siempre está presente.",
+            "Aquí el naufragio se vuelve origen, y el origen, refugio.",
+            "Es la imagen del amor que no se anuncia: se encarna ."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-32.jpeg"
+        },
+        {
+          "id": "sons-do-mar-33",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Naufraxios",
+          "dimensions": "50 x 70 cm - lienzo",
+          "catalogCode": "XC 057",
+          "materials": "Acrílico, tintas, asfáltica, pan de oro, gesso, arena",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Naufraxios es la cartografía de un derrumbe que encuentra su propia luz.",
+            "Las capas de azul profundo conviven con restos minerales y fragmentos dorados, como si el mar revelara los rastros de todo lo que ha sido arrastrado, hundido y, aun así, preservado.",
+            "En esta obra, el naufragio no es final: es sedimento.",
+            "Lo que parecía pérdida se vuelve territorio nuevo, una geología emocional donde el tiempo deposita verdad y belleza.",
+            "El pan de oro aparece como un rescoldo improbable:",
+            "la dignidad que permanece incluso después de la tormenta.",
+            "La materia rugosa —arena, gesso, alquitrán— sostiene la memoria del golpe, pero también la del resurgir .",
+            "Naufraxios es el origen de la serie porque nombra un hecho antiguo en ti:",
+            "nunca te hundiste del todo; te fuiste convirtiendo en litoral."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-33.jpeg"
+        },
+        {
+          "id": "sons-do-mar-34",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Inhala",
+          "dimensions": "40 x 40 cm - lienzo",
+          "catalogCode": "XC 065",
+          "materials": "Acrílico, arcilla, pasta de modelar, gesso y polvo de mica",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Inhala es un territorio que se abre hacia dentro: una expansión suave donde la materia respira, se eleva y recibe.",
+            "Los verdes, turquesas y dorados forman una atmósfera que parece suspender el tiempo, como el instante exacto en que el aire entra y el cuerpo se ensancha.",
+            "Las texturas funcionan como poros de una geología viva:",
+            "cráteres, relieves y grietas que inhalan luz y memoria, dejando que la superficie se convierta en un espacio interior.",
+            "Aquí la forma no empuja: acoge.",
+            "Todo se mueve hacia el centro , hacia ese punto donde nace la calma antes del impulso.",
+            "En Inhala, la materia se hace respiración:",
+            "una apertura que prepara el gesto, un silencio que invita a entrar."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-34.jpeg"
+        },
+        {
+          "id": "sons-do-mar-35",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Exhala",
+          "dimensions": "40 x 40 cm - lienzo",
+          "catalogCode": "XC 066",
+          "materials": "Acrílico, arcilla, pasta de modelar, gesso y polvo de mica",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Exhala es expansión y desprendimiento: una materia cálida que irradia, empuja y libera.",
+            "Los rojos, dorados y tierras abren un territorio donde la energía se desborda hacia fuera, como el aliento que estalla después de contenerse.",
+            "Las texturas funcionan como una geología incandescente: cavidades, filamentos y pulsos que recuerdan magma vivo, moviéndose hacia la superficie para decir su verdad.",
+            "Aquí la forma no recoge: se entrega.",
+            "El gesto se vuelve fuego, impulso y claridad que avanza sin miedo.",
+            "En Exhala, la materia se vuelve respiración abierta: una fuerza que atraviesa, un movimiento que afirma, una voz que sale al mundo."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-35.jpeg"
+        },
+        {
+          "id": "sons-do-mar-36",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "MEMORIAS I",
+          "dimensions": "45 X 95 cm - MDF",
+          "catalogCode": "XC 069",
+          "materials": "Acrílico, gesso, arena",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Memorias explora la huella del océano a través de una línea de horizonte que funciona como eje de tiempo y de equilibrio. La pieza incorpora texturas de gesso y arena que generan un relieve mineral, evocando erosión, sedimentos y respiraciones de luz.",
+            "La silueta del infinito emerge como forma primordial, señalando la continuidad de lo vivido y la transformación de la memoria en territorio. No representa el mar: trabaja con su recuerdo , con la materia que queda cuando la marea se retira"
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-36.jpeg"
+        },
+        {
+          "id": "sons-do-mar-37",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "MEMORIAS II",
+          "dimensions": "55 x 95 cm - MDF",
+          "catalogCode": "XC 070",
+          "materials": "Acrílico, gesso, arena, pan de oro, asfáltica.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Memorias II profundiza en la idea del océano como archivo vivo. Las capas de acrílico, arena y sedimentos crean un campo de color en movimiento donde la materia se mezcla con destellos de pan de oro, evocando la luz atrapada entre corrientes.",
+            "La obra funciona como un estrato emocional: una marea que avanza y retrocede dejando restos, minerales y memoria. No busca representar un paisaje, sino elpulso interior del agua, su vibración y su capacidad de transformar lo que toca.",
+            "Es una pieza donde la memoria se vuelve marea y la superficie respira con la misma fuerza del Atlántico."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-37.jpeg"
+        },
+        {
+          "id": "sons-do-mar-38",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "ESTRATOS",
+          "dimensions": "70 x 90 cm - Lienzo",
+          "catalogCode": "XC 101",
+          "materials": "Acrílico, gesso, arena, pan de oro.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Estratos explora la construcción del paisaje interior como si fuera un corte vertical de materia.",
+            "Las capas de gesso, arena y pigmento funcionan como sedimentos arquitectónicos, dispuestos en un eje horizontal que estructura la obra y genera una lectura espacial clara y contundente.",
+            "La superficie revela un ritmo de ascensos y descensos: zonas de densidad, zonas de transparencia y destellos de pan de oro que actúan como puntos de energía. No representa el mar, sino la huella que el mar deja en la materia, convertida aquí en topografía abstracta.",
+            "Pensada para espacios contemporáneos, Estratos aporta equilibrio, serenidad y profundidad visual. Su composición axial dialoga con la arquitectura y permite que la luz —natural o artificial— reactive los volúmenes y revele cada capa oculta.",
+            "Es una pieza donde la memoria se vuelve estructura y la superficie respira como un plano vivo del Atlántico interior."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-38.jpeg"
+        },
+        {
+          "id": "sons-do-mar-39",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Orfeo",
+          "dimensions": "50 x 70 cm - lienzo",
+          "catalogCode": "XC 102",
+          "materials": "Acrílico,gesso, tintas.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Orfeo es una obra sobre la voz que atraviesa la oscuridad.",
+            "No canta para ser escuchado: canta para no perder lo que ama.",
+            "La composición se organiza como un campo vibratorio donde las formas circulares emergen y se disuelven, suspendidas en una materia oceánica y profunda. No hay figura, pero hay presencia: cada núcleo parece contener memoria, latido, eco. La pintura no narra el mito; lo encarna.",
+            "El color —verdes abisales, turquesas, negros y destellos lumínicos— funciona como una partitura emocional. La materia se expande y se retrae, como si la obra respirara. Todo en ella es tránsito: entre la luz y la pérdida, entre el recuerdo y el silencio.",
+            "Orfeo no mira atrás.",
+            "Avanza sabiendo que la belleza no siempre salva, pero sí acompaña.",
+            "Es una obra sobre el poder frágil del arte:",
+            "no vencer a la muerte, sino descender sin romperse."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-39.jpeg"
+        },
+        {
+          "id": "sons-do-mar-40",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Presenza",
+          "dimensions": "30 x 40 cm - lienzo",
+          "catalogCode": "XC 103",
+          "materials": "Acrílico, tintas.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Presenza no representa: sucede .",
+            "Es una obra sobre el estar, sin relato previo ni promesa posterior.",
+            "La pintura se organiza como un flujo continuo de materia y color, donde los azules, verdes y veladuras claras se entrelazan sin jerarquía. No hay un punto focal dominante; todo el campo pictórico respira al mismo tiempo. La mirada no se dirige: permanece .",
+            "Aquí la materia no dramatiza. Se asienta.",
+            "Cada capa parece depositarse con la lógica del agua: por acumulación, por deriva, por tiempo. El gesto no irrumpe; acompaña.",
+            "Presenza habla de ese instante en el que ya no es necesario comprender ni avanzar.",
+            "Solo habitar .",
+            "No es memoria ni anticipación.",
+            "Es el ahora sostenido."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-40.jpeg"
+        },
+        {
+          "id": "sons-do-mar-41",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Estigia",
+          "dimensions": "50 x 70 cm - lienzo",
+          "catalogCode": "XC 105",
+          "materials": "Acrílico, pan de cobre y mica de oro",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Estigia no representa un abismo, sino un umbral .",
+            "La obra alude al río mítico que separa mundos, no como castigo, sino como tránsito consciente: elmomento en que algo se cruza y ya no hay retorno al estado anterior.",
+            "La composición triangular actúa como estructura de paso , una forma estable que canaliza el movimiento del agua. El flujo azul-verdoso atraviesa la obra con dirección clara, mientras el fondo cálido sostiene la escena, anclándola en lo terrestre. No hay caída ni violencia: hay cruce.",
+            "La veta de pan de cobre recorre el interior como una costura alquímica, señalando el lugar donde la transformación ocurre. No es herida, es integración: la materia registra el paso y lo convierte en memoria.",
+            "Estigia pertenece a la serie Cosmoxénese , donde el mar no es paisaje, sino matriz simbólica: origen, tránsito y regeneración. La obra habla de ese instante preciso en el que se abandona la defensa y se avanza con presencia, cuando el agua deja de amenazar y vuelve a sostener."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-41.jpeg"
+        },
+        {
+          "id": "sons-do-mar-42",
+          "series": "sons-do-mar",
+          "seriesTitle": "Sons do Mar",
+          "group": null,
+          "title": "Lúa",
+          "dimensions": "60 x 60 cm - lienzo",
+          "catalogCode": "XC 116",
+          "materials": "Acrílico, pigmentos minerales, bicarbonato.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Lúa es una obra centrada en la idea de núcleo y expansión. La composición se organiza en torno a una forma circular suspendida, que actúa como eje silencioso dentro de un campo pictórico en constante movimiento.",
+            "El color se despliega en capas fluidas de azules, verdes y blancos, atravesadas por acentos cálidos que activan la superficie sin romper su equilibrio. La materia, trabajada con pigmentos minerales y bicarbonato, genera texturas cambiantes que refuerzan la sensación de profundidad y transformación continua.",
+            "La presencia del círculo no funciona como símbolo cerrado, sino como punto de concentración: un espacio de calma relativa desde el que la pintura respira y se expande. No hay representación literal, sino una relación entre contención y deriva, entre centro y corriente.",
+            "Lúa propone una experiencia de observación pausada, donde la pintura se percibe como campo energético y estado, más que como imagen fija."
+          ],
+          "image": "/artworks/sons-do-mar/sons-do-mar-42.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "minis",
+      "title": "Pequerrechos",
+      "subtitle": "Pequeños en tamaño, inmensos en presencia",
+      "intro": [
+        "Pequerrechos reúne obras de pequeño formato que conservan la misma fuerza poética que las piezas mayores, pero en escala íntima.",
+        "Son fragmentos de mar, luz y textura pensados para habitar espacios cercanos: mesas, rincones, estantes, lugares donde la mirada descansa.",
+        "Cada pieza actúa como una miniatura del Atlántico: una ola contenida, una respiración, un territorio diminuto que vibra con vida propia.",
+        "Aquí lo pequeño no es menor:",
+        "es esencia destilada."
+      ],
+      "works": [
+        {
+          "id": "minis-1",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": null,
+          "title": "Morriña",
+          "dimensions": "20 x 25 cm - Díptico lienzo",
+          "catalogCode": "XC 100",
+          "materials": "Acrílico, gesso, arena, mica mineral",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Morriña es el gesto de una ola que vuelve siempre al mismo lugar. El díptico recoge ese instante en que el mar toca la orilla como quien recuerda una casa antigua: un vaivén suave, repetido, que reconoce y abraza.",
+            "La obra está construida como un recuerdo en movimiento: las veladuras turquesas sugieren la distancia del océano, mientras que la arena y los blancos espumosos trazan la frontera íntima donde el agua se rompe y se reúne. Cada textura conserva la huella de ese regreso —una marea emocional que avanza, retrocede y vuelve a tocar.",
+            "Aquí, Morríña es pertenencia:",
+            "la llamada silenciosa de un mar que reconoce su costa y vuelve a ella sin perderse nunca del todo."
+          ],
+          "image": "/artworks/minis/minis-1.jpeg"
+        },
+        {
+          "id": "minis-2",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": null,
+          "title": "Xanelas I & II",
+          "dimensions": "20 x 25 cm - Díptico lienzo",
+          "catalogCode": "XC 099",
+          "materials": "Acrílico, gesso, arena, pasta de modelar y mica mineral",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Xanelas son dos aperturas hacia el mar : dos miradas que se asoman al borde del agua como quien abre una ventana y deja pasar la luz. El díptico recoge ese instante en que la orilla respira, avanza y retrocede, dejando en la superficie un mapa líquido de espuma, arena y claridad.",
+            "Cada panel funciona como un fragmento del mismo gesto:",
+            "En Xanela I , el agua llega con fuerza suave, rompiendo la superficie en remolinos turquesa.",
+            "En Xanela II , la marea se retira, dejando al descubierto la transparencia del fondo y una línea de luz que ordena el paisaje.",
+            "Las texturas minerales conservan la vibración de la ola, un movimiento que limpia, renueva y abre espacio. Es una obra sobre el acto de asomarse: mirar el mar como quien reconoce un lugar que siempre vuelve a llamarnos.",
+            "Aquí, Xanelas es horizonte:",
+            "un umbral desde el que ver —y respirarse— con más claridad."
+          ],
+          "image": "/artworks/minis/minis-2.jpeg"
+        },
+        {
+          "id": "minis-3",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": null,
+          "title": "Se chove que chova",
+          "dimensions": "20 x 25 cm - Díptico lienzo",
+          "catalogCode": "XC 098",
+          "materials": "Acrílico y tintas acrílicas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Se chove que chova es un díptico que asume la tormenta sin resistencia : una obra que nace del gesto de dejar caer lo que tenga que caer. Las tintas se expanden como nubes que se abren, lluvias que resbalan por la superficie y corrientes interiores que encuentran su cauce.",
+            "En cada panel, los pigmentos azules, violetas y rosas funcionan como climas emocionales distintos:",
+            "– uno es oleaje que sube,",
+            "– el otro es cielo que descarga.",
+            "La obra captura ese instante en el que la emoción se vuelve atmósfera: el color llueve, se mezcla, busca su propio camino y revela, al secar, un territorio nuevo.",
+            "Las veladuras fluidas crean un paisaje cambiante donde nada permanece fijo: el agua decide la forma. Es un díptico sobre aceptar el tiempo, aceptar lo que llega y lo que se va, como una estación que hace su trabajo.",
+            "Aquí, Se chove que chova es rendición luminosa:",
+            "lo que cae, limpia.",
+            "lo que moja, revela.",
+            "lo que empapa, transforma."
+          ],
+          "image": "/artworks/minis/minis-3.jpeg"
+        },
+        {
+          "id": "minis-4",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": null,
+          "title": "Suspiro",
+          "dimensions": "20 x 25 cm - Díptico lienzo",
+          "catalogCode": "XC 097",
+          "materials": "Acrílico, gesso y tintas acrílicas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "En esta pieza, la materia se abre como si el cielo y el océano respirasen al mismo tiempo. Las texturas ascendentes y los azules profundos evocan una lluvia que no cae: se expande , como una emoción contenida que finalmente encuentra salida.",
+            "La luz blanca que surge en diagonal funciona como un destello - un suspiro- que atraviesa la superficie. El díptico se convierte así en un pequeño paisaje interior donde la tormenta no destruye, si no que revela."
+          ],
+          "image": "/artworks/minis/minis-4.jpeg"
+        },
+        {
+          "id": "minis-5",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": null,
+          "title": "Sedimentos I",
+          "dimensions": "15 x 22.5 cm Tablilla",
+          "catalogCode": "XC 072",
+          "materials": "Acrílico, gesso, arena, veladuras acuosas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Sedimentos I es una microgeología marina: un paisaje íntimo donde el verde erosionado y las capas veladas actúan como memoria del agua. La obra captura el instante en que la materia se asienta y revela lo que el océano deposita en silencio: fragmentos, vibraciones mínimas y huellas antiguas.",
+            "Las texturas minerales funcionan como un fondo submarino detenido en el tiempo, donde luz y sombra conviven en un equilibrio suave. Es una pieza que invita a mirar despacio: cada relieve es un resto de marea, un eco de profundidad transformado en color.",
+            "Aquí, el sedimento no es peso: es la forma en que el mar recuerda."
+          ],
+          "image": "/artworks/minis/minis-5.jpeg"
+        },
+        {
+          "id": "minis-6",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": null,
+          "title": "Sedimentos II",
+          "dimensions": "15 x 22.5 cm Tablilla",
+          "catalogCode": "XC 073",
+          "materials": "Acrílico, gesso, arena, veladuras acuosas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Sedimentos II continúa la escucha del mar desde dentro. pero esta vez desde una zona más cálida y luminosa. Las capas ligeras de acrílico, gesso y arena generan un relieve donde la materia funciona como un archivo estratificado: cada fragmento mineral actúa como un eco atrapado en la memoria del agua.",
+            "Los verdes abisales y los turquesas erosionados evocan frecuencias bajas, íntimas, que ascienden como un rumor líquido. La obra trabaja en la frontera entre lo visible y lo velado: aquí la luz se mezcla con sedimentos antiguos que vuelven a emerger.",
+            "Aquí, la luz regresa desde el fondo."
+          ],
+          "image": "/artworks/minis/minis-6.jpeg"
+        },
+        {
+          "id": "minis-7",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Os Catro Ventos",
+          "title": "Ruxidoiro",
+          "dimensions": "20 x 30 cm. Madera",
+          "catalogCode": "XC 075",
+          "materials": "Acrílico, gesso, pan de oro y pintura asfáltica.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Ruxidoiro es el rumor profundo del agua cuando despierta la materia. La obra captura el instante en que una corriente interna —turquesas vibrantes, negros minerales y destellos dorados— erosiona la superficie y revela un relieve vivo, casi tectónico.",
+            "Las veladuras acuosas funcionan como un paisaje en transformación: zonas que emergen, zonas que se hunden, un vaivén continuo donde la luz se fragmenta y se recompone. Cada textura registra un pequeño temblor, un eco de la energía que asciende desde lo subterráneo.",
+            "Aquí, Ruxidoiro es impulso:",
+            "una fuerza que arrastra, erosiona y abre caminos nuevos en la materia.",
+            "Os Catro Ventos es una serie que traduce los vientos en materia: cada dirección se convierte en textura, color y movimiento, como si el aire tomara cuerpo sobre la superficie.",
+            "Estas piezas pequeñas funcionan como brújulas emocionales: condensan atmósferas, ritmos y memorias del Atlántico, revelando como cada viento modela un estado interno distinto.",
+            "Nordés, Solano, Sul y Ponente forman un círculo completo - cuatro temperamentos, cuatro respiraciones del paisaje - que dialogan entre sí como estaciones del alma.",
+            "Aquí el viento ya no es clima : es orientación, impulso y origen."
+          ],
+          "image": "/artworks/minis/minis-7.jpeg"
+        },
+        {
+          "id": "minis-8",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Os Catro Ventos",
+          "title": "Nordés",
+          "dimensions": "15 x 22.5 cm Tablilla",
+          "catalogCode": "XC 076",
+          "materials": "Acrílico, gesso, pan de oro y polvo de mica.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Nordés es el viento claro y frío que limpia el horizonte. La obra capta ese impulso fresco a través de azules vibrantes, verdes ascendentes y destellos minerales que funcionan como chispas de luz en movimiento.",
+            "Las texturas erosionadas evocan un paisaje que despierta: cada relieve parece arrastrar memoria salina mientras el color se abre paso como una bocanada de aire nuevo. Es una pieza que trabaja en la frontera entre la turbulencia y la claridad, revelando cómo el viento reordena la superficie y prepara el paisaje para un nuevo ritmo.",
+            "Aquí , Nordés es transformación luminosa:",
+            "un comienzo, un despeje, una dirección que se afirma."
+          ],
+          "image": "/artworks/minis/minis-8.jpeg"
+        },
+        {
+          "id": "minis-9",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Os Catro Ventos",
+          "title": "Solano",
+          "dimensions": "15 x 22.5 cm Tablilla",
+          "catalogCode": "XC 077",
+          "materials": "Acrílico, gesso, pan de oro y mica dorada",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Solano es el viento cálido que asciende desde el este y enciende el color.",
+            "La obra recoge esa temperatura suave a través de veladuras doradas, verdes vibrantes y destellos minerales que funcionan como un resplandor en movimiento.",
+            "Las texturas erosionadas construyen un pequeño paisaje de claridad: aquí la luz no cae, se expande. Cada relieve activa un rumor templado que atraviesa la superficie y transforma el espacio en un mediodía detenido.",
+            "Aquí, Solano es apertura:",
+            "un viento que despierta, ilumina y despliega la materia."
+          ],
+          "image": "/artworks/minis/minis-9.jpeg"
+        },
+        {
+          "id": "minis-10",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Os Catro Ventos",
+          "title": "Sul",
+          "dimensions": "15 x 22.5 cm Tablilla",
+          "catalogCode": "XC 078",
+          "materials": "Acrílico, gesso, pan de oro y mica dorada",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Sul es el viento cálido del sur: un aliento que asciende desde el fondo y enciende la materia.",
+            "La obra traduce esa temperatura suave y envolvente mediante veladuras doradas, verdes luminosos y corrientes azules que funcionan como un pulso en movimiento.",
+            "Las texturas erosionadas revelan un paisaje abierto donde la luz se expande: cada relieve activa un resplandor que asciende desde dentro, como si el viento trajera consigo un rumor antiguo y fértil.",
+            "Aquí, Sul es expansión:",
+            "un viento que abraza, madura y despierta la claridad interior."
+          ],
+          "image": "/artworks/minis/minis-10.jpeg"
+        },
+        {
+          "id": "minis-11",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Os Catro Mares",
+          "title": "Ponente",
+          "dimensions": "15 x 22.5 cm Tablilla",
+          "catalogCode": "XC 079",
+          "materials": "Acrílico, gesso, pan de oro y mica dorada",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Ponente es el viento tibio que llega del oeste: un soplo que trae calma, madurez y una luz que desciende lentamente sobre la superficie. La obra recoge esa claridad templada mediante veladuras doradas, verdes suaves y destellos minerales que funcionan como un eco de sol filtrado por el horizonte.",
+            "Las texturas erosionadas se despliegan como un paisaje sereno donde cada relieve activa un ritmo pausado: aquí el color no irrumpe, se posa. Es una pieza que trabaja en la frontera entre el resplandor y la sombra, revelando cómo el viento occidental ordena la materia en un equilibrio contenido.",
+            "Aquí, Ponente es sosiego:",
+            "un viento que aquieta, asienta y sostiene la luz.",
+            "Os Catro Mares es una serie que recoge cuatro formas de agua:",
+            "cuatro mares simbólicos donde la luz, la sal y la memoria adoptan cuerpos distintos.",
+            "Cada miniatura funciona como una atmósfera líquida: condensan ritmos, brillos, profundidades y silencios del océano Atlántico, revelando cómo cada mar posee un carácter propio, una energía emocional y una huella de origen.",
+            "Aquí el agua no es solo materia: es tiempo, respiración y memoria en movimiento.",
+            "Mar de Ardora, Mar de Alborán, Mar de Sargazos y Mar de Prata forman un mapa íntimo del océano:",
+            "cuatro luces, cuatro ritmos, cuatro paisajes que dialogan entre sí como estaciones de la marea interior.",
+            "Aquí el mar no es frontera:",
+            "es camino, latido y casa."
+          ],
+          "image": "/artworks/minis/minis-11.jpeg"
+        },
+        {
+          "id": "minis-12",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Os Catro Mares",
+          "title": "Mar de Ardora",
+          "dimensions": "20 x 30 cm. Madera",
+          "catalogCode": "XC 080",
+          "materials": "Acrílico, gesso, red y polvo de mica dorado.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Mar de Ardora es el resplandor que nace en la oscuridad: una luz que brota del agua cuando la noche respira. La obra captura ese instante en el que el mar se enciende desde dentro —como si el movimiento invisible de la marea despertara un fulgor antiguo, íntimo, casi vivo.",
+            "Las veladuras turquesas y los dorados fluidos construyen un paisaje que palpita: cada relieve recoge el gesto del agua bajo la luna, cada brillo mineral funciona como bioluminiscencia suspendida en el tiempo. Es una pieza que invita a mirar despacio, porque la luz no aparece de golpe: crece, como un secreto que asciende desde el fondo.",
+            "Aquí, Mar de Ardora es revelación:",
+            "una claridad que surge en silencio y transforma la noche en un mapa luminoso."
+          ],
+          "image": "/artworks/minis/minis-12.jpeg"
+        },
+        {
+          "id": "minis-13",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Os Catro Mares",
+          "title": "Mar de Alborán",
+          "dimensions": "20 x 30 cm. Madera",
+          "catalogCode": "XC 081",
+          "materials": "Acrílico, gesso, red y polvo de mica dorado.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Mar de Alborán es el mar donde el Atlántico y el Mediterráneo se tocan: una zona de encuentro, tensión y corrientes que se cruzan como si el agua respirara en dos lenguas distintas. La obra captura ese instante en el que dos mares chocan y se reconocen: azules profundos que avanzan, verdes que retroceden, destellos dorados que vibran en la superficie como señales migratorias.",
+            "Las veladuras fluidas generan un paisaje en movimiento: cada trazo recoge la fricción entre masas de agua diferentes, un rumor cálido que asciende desde el sur y una corriente fría que llega del oeste. El relieve mineral funciona aquí como cartografía viva: líneas que se abren, grietas que se iluminan, territorios que emergen y se deshacen.",
+            "Aquí, Mar de Alborán es umbral:",
+            "un punto donde dos mares se encuentran y la materia decide en qué dirección seguir."
+          ],
+          "image": "/artworks/minis/minis-13.jpeg"
+        },
+        {
+          "id": "minis-14",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Os Catro Mares",
+          "title": "Mar de Sargazos",
+          "dimensions": "20 x 30 cm. Madera",
+          "catalogCode": "XC 082",
+          "materials": "Acrílico, gesso, red y polvo de mica dorado.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Mar de Sargazos es el territorio donde el océano se detiene sin detenerse: un mar suspendido, cubierto de algas errantes que viajan sin rumbo fijo, creando una superficie viva que respira como un bosque flotante. La obra captura ese estado entre quietud y movimiento, donde el agua parece escuchar su propio pulso.",
+            "Las veladuras verdes, turquesas y los destellos dorados evocan corrientes suaves que no arrastran, sino que envuelven. Cada relieve funciona como una traza vegetal, como una raíz marina que se estira, se enreda y vuelve a nacer. Es un paisaje íntimo, casi oculto, donde la luz queda atrapada y se libera en fragmentos móviles.",
+            "Aquí, Mar de Sargazos es suspensión:",
+            "un lugar donde el océano se recoge, madura y revela lo que flota entre dos mundos."
+          ],
+          "image": "/artworks/minis/minis-14.jpeg"
+        },
+        {
+          "id": "minis-15",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Os Catro Mares",
+          "title": "Mar de Prata",
+          "dimensions": "20 x 30 cm. Madera",
+          "catalogCode": "XC 083",
+          "materials": "Acrílico, gesso, red y polvo de mica dorado.",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Mar de Prata es el instante en que el Atlántico se convierte en un espejo líquido: una superficie que recoge la luz y la devuelve multiplicada, como si cada ondulación fuese una línea de plata en movimiento. La obra captura ese resplandor suave que aparece cuando el mar se aquieta y la claridad se extiende sobre él como un velo luminoso.",
+            "Las veladuras verdes, turquesas y los dorados suspendidos componen un paisaje donde la luz no cae: se desliza. Cada relieve refleja el temblor de una marea tenue que avanza sin prisa, como si el océano respirara desde dentro. Es un mar maduro, amplio, contemplativo.",
+            "Aquí, Mar de Prata es quietud brillante:",
+            "un territorio donde la claridad se posa, permanece y transforma el agua en un campo de luz."
+          ],
+          "image": "/artworks/minis/minis-15.jpeg"
+        },
+        {
+          "id": "minis-16",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Os Catro Mares",
+          "title": "Érguete",
+          "dimensions": "20 x 30 cm. Madera",
+          "catalogCode": "XC 117",
+          "materials": "Acrílico, gesso, tintas y veladuras minerales",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Érguete nace del gesto del agua cuando decide levantarse. No describe una ola, sino un impulso: materia en ascenso, energía que irrumpe y se afirma.",
+            "La pintura se comporta como líquido vivo, construyendo una textura densa y vibrante.",
+            "Una pieza de pequeño formato, contenida en tamaño, pero clara en presencia."
+          ],
+          "image": "/artworks/minis/minis-16.jpeg"
+        },
+        {
+          "id": "minis-17",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Os Catro Mares",
+          "title": "Acouga",
+          "dimensions": "20 x 30 cm. Madera",
+          "catalogCode": "XC 118",
+          "materials": "Acrílico, gesso, tintas y veladuras minerales",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Acouga habla del gesto contrario al impulso: el momento en que la energía se recoge y se aquieta.",
+            "La materia gira, se concentra y respira hacia dentro. Los verdes y amarillos construyen un espacio circular y orgánico, donde la pintura fluye sin tensión.",
+            "Es una pieza de pequeño formato que transmite calma contenida y equilibrio interior ."
+          ],
+          "image": "/artworks/minis/minis-17.jpeg"
+        },
+        {
+          "id": "minis-18",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Os Catro Mares",
+          "title": "Sinapsis",
+          "dimensions": "20 x 30 cm. Madera",
+          "catalogCode": "XC 119",
+          "materials": "Acrílico, gesso, tintas y veladuras minerales",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Sinapsis explora el momento de conexión entre fragmentos.",
+            "La materia se cruza, se superpone y establece vínculos, como impulsos que se transmiten bajo la superficie. Las capas azules, verdes y arenas generan un espacio denso y vibrante, donde el gesto no es lineal, sino relacional.",
+            "Es una pieza de pequeño formato que habla de enlace, tránsito y comunicación interior."
+          ],
+          "image": "/artworks/minis/minis-18.jpeg"
+        },
+        {
+          "id": "minis-19",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Os Catro Mares",
+          "title": "Ítaca",
+          "dimensions": "20 x 30 cm. Madera",
+          "catalogCode": "XC 120",
+          "materials": "Acrílico, gesso, tintas y veladuras minerales",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Ítaca evoca el viaje y la idea de regreso.",
+            "La materia se despliega en azules profundos y turquesas, creando un paisaje interior que remite al mar, a la distancia y a la memoria. Las capas y veladuras generan un horizonte difuso donde la pintura avanza y se recoge, como una travesía silenciosa.",
+            "Es una pieza de pequeño formato que condensa búsqueda, permanencia y destino interior."
+          ],
+          "image": "/artworks/minis/minis-19.jpeg"
+        },
+        {
+          "id": "minis-20",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Os Catro Mares",
+          "title": "Néboa",
+          "dimensions": "20 x 30 cm. Madera",
+          "catalogCode": "XC 128",
+          "materials": "Acrílico, gesso, tintas y veladuras minerales",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Neboa evoca el mar cuando la luz se disuelve y todo se vuelve atmósfera.",
+            "La pintura se construye con capas transparentes de turquesa y verde frío, atravesadas por una presencia oscura que sugiere costa, sombra o memoria.",
+            "Es una pieza de pequeño formato que condensa distancia, silencio y profundidad emocional."
+          ],
+          "image": "/artworks/minis/minis-20.jpeg"
+        },
+        {
+          "id": "minis-21",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Os Catro Mares",
+          "title": "Xeada",
+          "dimensions": "20 x 30 cm. Madera",
+          "catalogCode": "XC 129",
+          "materials": "Acrílico, gesso, tintas y veladuras minerales",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Xeada evoca el frío quieto del océano en invierno: ese instante en que el mar parece detenido.",
+            "La pintura se construye con capas transparentes y una presencia oscura lateral que actúa como costa o sombra, dando profundidad sin necesidad de narración.",
+            "Es una pieza de pequeño formato que condensa contención, calma y claridad."
+          ],
+          "image": "/artworks/minis/minis-21.jpeg"
+        },
+        {
+          "id": "minis-22",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Os Catro Mares",
+          "title": "Hío",
+          "dimensions": "20 x 30 cm. Madera",
+          "catalogCode": "XC 130",
+          "materials": "Acrílico, gesso, tintas y veladuras minerales",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Hío es un cabo de azul absoluto: roca y océano en tensión.",
+            "La pintura se sostiene en un horizonte limpio y una presencia mineral que avanza como un filo, creando una sensación de lugar real y, al mismo tiempo, mítico.",
+            "Es una pieza de pequeño formato que condensa fuerza, presencia y destino ."
+          ],
+          "image": "/artworks/minis/minis-22.jpeg"
+        },
+        {
+          "id": "minis-23",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Os Catro Mares",
+          "title": "Auria",
+          "dimensions": "20 x 30 cm. Madera",
+          "catalogCode": "XC 131",
+          "materials": "Acrílico, gesso, tintas, pan de oro y veladuras minerales",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Auria trabaja la idea de luz mineral: el oro aparece como sedimento, no como adorno.",
+            "La pintura se expande en verdes oceánicos, grises y espuma, como un choque entre agua viva y materia antigua. Las capas generan un territorio en movimiento, entre lo orgánico y lo geológico.",
+            "Es una pieza de pequeño formato que condensa transformación, brillo interior y valor simbólico ."
+          ],
+          "image": "/artworks/minis/minis-23.jpeg"
+        },
+        {
+          "id": "minis-24",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Os Catro Mares",
+          "title": "Calma Chicha",
+          "dimensions": "20 x 30 cm. Madera",
+          "catalogCode": "XC 132",
+          "materials": "Acrílico, gesso, tintas y veladuras minerales",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Calma Chicha nombra un estado raro del océano: cuando el agua se queda quieta y el mundo parece suspenderse.",
+            "La pintura se construye con capas profundas de turquesa y un horizonte oscuro que contiene el espacio. Los blancos aparecen como espuma mínima, casi respiración.",
+            "Es una pieza de pequeño formato que condensa pausa, quietud y contemplación ."
+          ],
+          "image": "/artworks/minis/minis-24.jpeg"
+        },
+        {
+          "id": "minis-25",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Os Catro Mares",
+          "title": "Pingadelas",
+          "dimensions": "20 x 30 cm. Madera",
+          "catalogCode": "XC 133",
+          "materials": "Acrílico, gesso, tintas y veladuras minerales",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Pingadelas es el mar en su versión más orgánica: gotas, espuma y corriente.",
+            "Los blancos atraviesan el color como una red viva, entre lo marino y lo neuronal, generando una sensación de movimiento continuo. Las capas transparentes dejan ver profundidad y materia bajo la superficie.",
+            "Es una pieza de pequeño formato que condensa energía, ritmo y vida ."
+          ],
+          "image": "/artworks/minis/minis-25.jpeg"
+        },
+        {
+          "id": "minis-26",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Papeladas",
+          "title": "A Modo",
+          "dimensions": "20 x 30 cm. Madera",
+          "catalogCode": "XC 134",
+          "materials": "Acrílico, gesso, tintas y veladuras minerales",
+          "available": true,
+          "status": "available",
+          "story": [
+            "A Modo evoca el mar cuando entra en un estado de pausa: agua que no empuja, que sostiene.",
+            "La obra se construye con capas transparentes de turquesa y azul profundo, atravesadas por una línea mínima de espuma. Bajo la superficie aparecen trazos y veladuras que recuerdan a corrientes, mapas o memoria.",
+            "Es una pieza de pequeño formato que condensa sostén, equilibrio y serenidad .",
+            "El trazo íntimo del mar en su forma más ligera.",
+            "Papeladas reúne obras creadas sobre papel donde el gesto aparece desnudo, directo, sin filtros: pequeñas mareas de color, texturas y relieves que capturan la emoción en el instante mismo en que nace.",
+            "Son piezas que conservan la frescura del proceso:",
+            "veladuras que respiran, arenas que se posan como memoria, líneas que parecen susurradas más que pintadas. Cada obra funciona como una miniatura viva del Atlántico, un fragmento de luz y movimiento que cabe en la mano.",
+            "Aquí el formato es humilde, pero la presencia no:",
+            "lo pequeño revela lo esencial .",
+            "En estas obras el mar no necesita extensión para decirse,",
+            "solo un trozo de papel donde dejar su pulso."
+          ],
+          "image": "/artworks/minis/minis-26.jpeg"
+        },
+        {
+          "id": "minis-27",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Papeladas",
+          "title": "Aire",
+          "dimensions": "30 x 40 cm - A3",
+          "catalogCode": "XC 085",
+          "materials": "Acrílico, arena, gesso, tintas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Aire es un remolino suave de luz y movimiento:",
+            "azules que respiran, veladuras que se abren paso y una sensación de ligereza que flota en la superficie.",
+            "Una pieza que limpia, despeja y deja entrar claridad."
+          ],
+          "image": "/artworks/minis/minis-27.jpeg"
+        },
+        {
+          "id": "minis-28",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Papeladas",
+          "title": "Auga",
+          "dimensions": "30 x 40 cm - A3",
+          "catalogCode": "XC 086",
+          "materials": "Acrílico, arena, gesso, tintas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Auga es una corriente azul que se abre paso entre veladuras y arenas:",
+            "una mezcla de espuma, brillo y ritmo líquido que parece moverse sobre el papel.",
+            "Una pieza que fluye limpia. como un fragmento pequeño de mar en calma."
+          ],
+          "image": "/artworks/minis/minis-28.jpeg"
+        },
+        {
+          "id": "minis-29",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Papeladas",
+          "title": "Terra",
+          "dimensions": "30 x 40 cm - A3",
+          "catalogCode": "XC 087",
+          "materials": "Acrílico, arena, gesso, tintas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Terra es un latido mineral: capas que se mezclan como estratos vivos. donde lo orgánico y lo oceánico se encuentran en un mismo gesto.",
+            "Una superficie que recuerda raíces y caminos antiguos, como si la tierra respirara bajo el color."
+          ],
+          "image": "/artworks/minis/minis-29.jpeg"
+        },
+        {
+          "id": "minis-30",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Papeladas",
+          "title": "Menciña I",
+          "dimensions": "30 x 40 cm - A3",
+          "catalogCode": "XC 088",
+          "materials": "Acrílico, arena, gesso, tintas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Menciña I es una caricia de agua y luz: un gesto suave donde el verde atlántico se mezcla con brillos que calman.",
+            "Su textura recuerda un remedio antiguo - una medicina del mar - que limpia, sosiega y deja la mirada respirando."
+          ],
+          "image": "/artworks/minis/minis-30.jpg"
+        },
+        {
+          "id": "minis-31",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Papeladas",
+          "title": "Menciña II",
+          "dimensions": "30 x 40 cm - A3",
+          "catalogCode": "XC 089",
+          "materials": "Acrílico, arena, gesso, tintas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Menciña II es un baño de luz verde y dorada: una mezcla de aguas suaves y destellos que despiertan.",
+            "Su vibración recuerda a las curas antiguas del mar, esas que no sólo alivian, sino que renuevan.",
+            "Una pieza que limpia por dentro y deja un rastro de claridad."
+          ],
+          "image": "/artworks/minis/minis-31.jpg"
+        },
+        {
+          "id": "minis-32",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Papeladas",
+          "title": "Menciña III",
+          "dimensions": "30 x 40 cm - A3",
+          "catalogCode": "XC 090",
+          "materials": "Acrílico, arena, gesso, tintas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Menciña III nos recuerda al corazón, un verde sereno que envuelve el centro vibrante de la pieza.",
+            "La textura reúne lo que se quiebra y lo que florece, como si el color hiciese de vendaje y de impulso a la vez.",
+            "Una obra que calma, repara y deja un brillo que permanece."
+          ],
+          "image": "/artworks/minis/minis-32.jpeg"
+        },
+        {
+          "id": "minis-33",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Papeladas",
+          "title": "Menciña IV",
+          "dimensions": "30 x 40 cm - A3",
+          "catalogCode": "XC 091",
+          "materials": "Acrílico, arena, gesso, tintas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Menciña IV es una caricia fresca: un verde acuoso que parece respirar calma.",
+            "Las pequeñas irrupciones de textura actúan como puntos de luz, micro-latidos que reparan lo que tocan.",
+            "Una obra sencilla y sanador, pensada para tener claridad y alivio al espacio."
+          ],
+          "image": "/artworks/minis/minis-33.jpeg"
+        },
+        {
+          "id": "minis-34",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Papeladas",
+          "title": "Menciña V",
+          "dimensions": "20 x 30 cm - A4",
+          "catalogCode": "XC 092",
+          "materials": "Acrílico, arena, gesso, tintas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Menciña V es un pequeño territorio de alivio: verdes que fluyen como agua clara y una textura que sostiene sin pesar.",
+            "Los fragmentos dorados y terrosos funcionan como cicatrices luminosas, marcas que ya no duelen, pero guían.",
+            "Una pieza íntima, ligera y reparadora, pensada para aconpañar y traer sosiego al espacio."
+          ],
+          "image": "/artworks/minis/minis-34.jpeg"
+        },
+        {
+          "id": "minis-35",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Papeladas",
+          "title": "Menciña VI",
+          "dimensions": "20 x 30 cm - A4",
+          "catalogCode": "XC 093",
+          "materials": "Acrílico, arena, gesso, tintas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Menciña VI es un abrazo visual: dos formas que se buscan, se reconocen y se sostienen en un paisaje turquesa que calma.",
+            "La textura central late como un punto de encuentro - un núcleo cálido rodeado de profundidad - , mientras los pequeños destellos rojos funcionan como pulsos de vida.",
+            "Es un apieza que habla de vínculo y reparación, una medicina suave para espacios que necesitan armonía y compañía."
+          ],
+          "image": "/artworks/minis/minis-35.jpeg"
+        },
+        {
+          "id": "minis-36",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Papeladas",
+          "title": "Menciña VII",
+          "dimensions": "20 x 30 cm - A4",
+          "catalogCode": "XC 094",
+          "materials": "Acrílico, arena, gesso, tintas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Menciña VII es un pequeño remanso: un círculo azul que se abre como una laguna calma, donde la materia parece flotar en suspensión.",
+            "Los rojos dispersos actúan como señales de vida - minúsculos organismos- que animan la quietud del fondo.",
+            "La textura central recuerda una herida que ya ha empezado a cerrar.",
+            "Es una pieza que invita a respirar más lento, un gesto de aire para espacios que necesitan suavidad y claridad."
+          ],
+          "image": "/artworks/minis/minis-36.jpeg"
+        },
+        {
+          "id": "minis-37",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Papeladas",
+          "title": "Menciña VIII",
+          "dimensions": "20 x 30 cm - A4",
+          "catalogCode": "XC 095",
+          "materials": "Acrílico, arena, gesso, tintas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Menciña VIII nace como una curación lenta: la materia se desplaza en diagonal, como si un río tibio arrastrara restos de un pasado que ya se desprende.",
+            "Los verdes y azules forman un lecho sereno, mientras los pequeños acentos rojizos actúan como chispas de vida que aún persisten.",
+            "Es una pieza que habla de calma: del momento en que la herida respira y empieza a transformarse en paisaje.",
+            "Un recordatorio de que sanar también puede ser suave."
+          ],
+          "image": "/artworks/minis/minis-37.jpeg"
+        },
+        {
+          "id": "minis-38",
+          "series": "minis",
+          "seriesTitle": "Pequerrechos",
+          "group": "Papeladas",
+          "title": "Menciña IX",
+          "dimensions": "20 x 30 cm - A4",
+          "catalogCode": "XC 096",
+          "materials": "Acrílico, arena, gesso, tintas",
+          "available": true,
+          "status": "available",
+          "story": [
+            "Menciña IX es un rastro de alivio moviéndose en vertical: una figura casi corporal que parece emerger desde el fondo, como si la propia materia buscara volver a la superficie para respirar.",
+            "Los dorados y turquesas actúan como luz que se abre paso entre capas antiguas, revelando un territorio que ya no duele igual.",
+            "Es un gesto de ascenso, de recuperación lenta, de piel que vuelve a sentir.",
+            "Una pequeña cartografía de como se levanta algo que estuvo hundido."
+          ],
+          "image": "/artworks/minis/minis-38.jpeg"
+        }
+      ]
+    }
+  ],
+  "archivo": {
+    "id": "archivo",
+    "title": "Archivo",
+    "subtitle": "",
+    "intro": [],
+    "works": [
+      {
+        "id": "archivo-1",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Hipoacusia Submerxida",
+        "dimensions": "30 x 40 cm - lienzo",
+        "catalogCode": "XC 001",
+        "materials": "Acrílico, gesso, arena, veladuras acuosas",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Hipoacusia Submerxida interpreta la experiencia de escuchar el mar desde dentro: un sonido filtrado por agua, memoria y distancia. Las capas de acrílico, gesso y arena generan un relieve mineral que funciona como un paisaje sumergido, donde cada textura actúa como eco atrapado en la materia.",
+          "La obra indaga en la frontera entre lo audible y lo velado. Los turquesas erosionados evocan frecuencias bajas, íntimas, como si el océano hablara desde un interior líquido. Al sumergirse en sus veladuras, la percepción cambia: lo visible se vuelve sonido.",
+          "Aquí la hipoacusia no es ausencia,",
+          "es otra forma de oír la marea."
+        ],
+        "image": "/artworks/archivo/archivo-1.jpg"
+      },
+      {
+        "id": "archivo-2",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Cinzas de Sal",
+        "dimensions": "30 x 40 cm - Tablilla",
+        "catalogCode": "XC007",
+        "materials": "Acrílico , gesso mineral, arena, veladuras frías.",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Cinzas de Sal habita el territorio donde el océano se vuelve memoria suspendida. Las capas erosionadas de acrílico y arena forman un paisaje helado, casi lunar, donde la sal cristaliza como ceniza luminosa sobre un mar silencioso.",
+          "La obra funciona como una atmósfera de deshielo emocional : blancos agrietados, grises minerales y brumas azuladas que revelan un océano detenido en su propia respiración.",
+          "Es un cuadro sobre la huella fría de la marea cuando ya se ha retirado.",
+          "Aquí la luz no estalla: permanece, como un eco que respira desde dentro."
+        ],
+        "image": "/artworks/archivo/archivo-2.jpg"
+      },
+      {
+        "id": "archivo-3",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Adriano",
+        "dimensions": "50 x 70 cm - Lienzo",
+        "catalogCode": "XC 011",
+        "materials": "Acrílico, gesso, cartón, piedras, arena y tierra",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Adriano es un horizonte interior construido con estratos reales de camino: piedras recogidas en Mérida y Ponferrada, lugares que simbolizan historia, tránsito y herencia.",
+          "La obra se organiza en tres planos:",
+          "– Luz en la parte superior, donde los amarillos se disuelven en verde agua, como un cielo que abre futuro.",
+          "– Memoria mineral en el centro, una franja donde la materia se fractura y recompone, guardando la huella del viaje.",
+          "– Profundidad fértil en la base, donde tierra y sombra generan un fondo que sostiene.",
+          "En conjunto, la pieza es un umbral:",
+          "lo que asciende hacia claridad y lo que arraiga para sostener.",
+          "Adriano no representa un lugar, sino una travesía.",
+          "Una reconstrucción hecha de territorio, memoria y horizonte."
+        ],
+        "image": "/artworks/archivo/archivo-3.jpg"
+      },
+      {
+        "id": "archivo-4",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Cíes",
+        "dimensions": "30 x 40 cm - Lienzo",
+        "catalogCode": "XC 016",
+        "materials": "Acrílico, gesso mineral , arena, veladuras profundas.",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Cíes es una geografía revelada desde la altura: un archipiélago que emerge con precisión mineral sobre un mar que respira en capas de azul.",
+          "La obra interpreta las islas como un cuerpo vivo —una columna vertebral luminosa— donde cada relieve recoge el pulso del Atlántico.",
+          "Las veladuras profundas construyen una atmósfera de inmersión: el color no es superficie, sino hondura. El azul se despliega en gradientes que sugieren corrientes frías, zonas de calma y la vibración antigua del océano alrededor de la roca.",
+          "La arena se integra como memoria física de la costa, una huella que ancla la imagen al territorio real.",
+          "Aquí, Cíes es territorio y es sueño:",
+          "una visión cartográfica atravesada por la sensibilidad del agua, donde las islas aparecen como una revelación serena en medio del vasto azul."
+        ],
+        "image": "/artworks/archivo/archivo-4.jpeg"
+      },
+      {
+        "id": "archivo-5",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Fervenza",
+        "dimensions": "30 x 40 cm - Tablilla",
+        "catalogCode": "XC 018",
+        "materials": "Acrílico, gesso, arena.",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Fervenza es el instante en que el agua se abre para revelar su corazón.",
+          "La obra condensa un movimiento vertical —ascenso y caída— que deja en el centro un fulgor rojo, como si la corriente mostrase por un segundo la vida que la impulsa.",
+          "Las capas de gesso y arena generan un relieve que recuerda a una garganta mineral: estratos que se separan, líneas que tiemblan y convergen hacia un núcleo que arde bajo el agua. Las veladuras turquesas envuelven esa pulsación con calma, como si el océano protegiera un secreto incandescente.",
+          "El rojo, atrapado entre pliegues, funciona como un latido subacuático:",
+          "una energía que asciende desde lo profundo para romper la superficie y volver a descender.",
+          "Aquí, Fervenza es revelación:",
+          "un corazón sumergido que insiste en hacerse visible, aunque sea solo un instante."
+        ],
+        "image": "/artworks/archivo/archivo-5.jpeg"
+      },
+      {
+        "id": "archivo-6",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Garabullos",
+        "dimensions": "30 x 40 cm - Tablilla",
+        "catalogCode": "XC 019",
+        "materials": "Acrílico, gesso, arena, conchas",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Garabullos captura el juego del mar cuando todo parece ligero: ramas, espumas, trozos de vida que la corriente mueve sin prisa, como si el océano dibujara su propia caligrafía sobre la superficie.",
+          "Las texturas de gesso y arena generan un relieve cálido, casi terrestre, que contrasta con las aguas turquesas que lo envuelven. Las conchas incrustadas funcionan como pequeños núcleos de historia: restos que no se pierden, sino que flotan, sobreviven y encuentran nueva forma.",
+          "El movimiento circular del agua organiza este caos amable: un vaivén que recoge, suelta, mezcla y vuelve a reunir lo disperso.",
+          "Lo que parecía residuo se convierte aquí en traza, en memoria suspendida por la marea.",
+          "En Garabullos, la materia menor —lo que el mar arrastra sin importancia— revela otra verdad:",
+          "todo lo que flota tiene su propio destino, su propio ritmo, su propio regreso."
+        ],
+        "image": "/artworks/archivo/archivo-6.jpeg"
+      },
+      {
+        "id": "archivo-7",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Ollada",
+        "dimensions": "30 x 40 cm - Tablilla",
+        "catalogCode": "XC 022",
+        "materials": "Acrílico, gesso, arena y conchas",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Ollada es una apertura: un ojo mineral que se asoma al interior del océano.",
+          "La pieza funciona como un umbral donde lo terrestre y lo acuático se miran mutuamente. La superficie rugosa del borde —ocre, dorada, casi geológica— enmarca un centro líquido que vibra en turquesas y azules profundos, como si fuese una laguna primitiva protegida por un anillo de tierra.",
+          "Las conchas incrustadas actúan como testigos antiguos, pequeñas memorias del mar que emergen para recordar que toda mirada verdadera nace de la materia y del tiempo.",
+          "En esta obra, el mar no es solo paisaje: es un espejo. Un espacio que devuelve una visión interior a quien contempla. “Ollada” es tanto una mirada al océano como la sensación de ser mirado por él.",
+          "El resultado es una pieza que invita a detenerse, a escuchar y a ver desde dentro: un ojo abierto de agua."
+        ],
+        "image": "/artworks/archivo/archivo-7.jpeg"
+      },
+      {
+        "id": "archivo-8",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Lesma",
+        "dimensions": "30 x 40 cm - Tablilla",
+        "catalogCode": "XC 024",
+        "materials": "Acrílico, gesso mineral , arena y conchas",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "En Lesma, la materia se convierte en rastro: un gesto lento, orgánico, casi imperceptible, que sin embargo transforma por completo la superficie que toca. La obra parece surgir de un suelo vivo, erosionado y fértil, donde cada relieve guarda memoria de un movimiento mínimo pero persistente.",
+          "La paleta terrosa, con verdes minerales que emergen como oxidaciones antiguas, evoca la piel húmeda de los bosques atlánticos; la textura —rugosa, densa, estratificada— recuerda esa huella que dejan los cuerpos pequeños cuando avanzan sin prisa pero sin pausa.",
+          "Aquí, lo diminuto adquiere dignidad de paisaje.",
+          "Lesma habla del avance silencioso: de los procesos internos que casi no vemos, pero que cambian nuestra forma, nuestro ritmo y nuestro destino. La obra celebra ese otro tiempo, el tiempo lento que sostiene la vida profunda, la que no necesita exhibirse para ser poderosa.",
+          "Es una pieza que invita a detener la mirada y descubrir que incluso en lo más pequeño hay una geología íntima y un pulso antiguo."
+        ],
+        "image": "/artworks/archivo/archivo-8.jpeg"
+      },
+      {
+        "id": "archivo-9",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Samil",
+        "dimensions": "50 x 70 cm - lienzo",
+        "catalogCode": "XC 029",
+        "materials": "Acrílico, gesso, arena, veladuras acuosas",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Samil es memoria luminosa: la orilla donde el mar se despliega en ritmos largos y previsibles, como una respiración antigua que vuelve siempre al mismo lugar. La obra captura ese instante en el que la ola se acerca sin prisa, dibujando curvas suaves que modelan la arena y dejan un pulso de claridad sobre el borde costero.",
+          "Las veladuras turquesas y los blancos espumosos funcionan como estratos de movimiento: capas que se superponen y retroceden, revelando la transparencia del agua justo antes de romper. En la arena aparecen pequeñas sombras minerales, restos de conchas y depósitos que la marea distribuye como si fueran huellas de un tiempo más hondo.",
+          "La composición mantiene un equilibrio sereno: nada irrumpe, nada amenaza; el mar se abre en líneas limpias que generan una sensación de calma expansiva, casi meditativa. Es un paisaje que no solo se mira: se recuerda.",
+          "Aquí, Samil es presencia:",
+          "el rumor del Atlántico convertido en claridad, descanso y horizonte."
+        ],
+        "image": "/artworks/archivo/archivo-9.jpg"
+      },
+      {
+        "id": "archivo-10",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Alma Ardente",
+        "dimensions": "50 x 70 cm - Lienzo",
+        "catalogCode": "XC 030",
+        "materials": "Acrílico, gesso, corteza, cenizas , líquen y pan de oro",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Alma Ardente nace de los incendios que arrasaron Galicia en 2025.",
+          "La corteza quemada y las cenizas reales incorporadas a la obra guardan la memoria del bosque herido: aquello que ardió, aquello que resistió.",
+          "En el centro, la llama vertical no es destrucción, sino alma viva: la fuerza que se eleva incluso cuando el territorio se oscurece. El pan de oro introduce una luz que no es exterior, sino interior: la dignidad profunda de una tierra que se rehace desde sus brasas.",
+          "La obra oscila entre duelo y renacimiento.",
+          "Entre la cicatriz negra del árbol y el fuego que se niega a extinguirse.",
+          "Galicia arde, sí, pero también renace.",
+          "Este cuadro es la respiración de esa resiliencia."
+        ],
+        "image": "/artworks/archivo/archivo-10.jpg"
+      },
+      {
+        "id": "archivo-11",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Corgo",
+        "dimensions": "40 x 40 cm - lienzo",
+        "catalogCode": "XC 035",
+        "materials": "Acrílico, gesso, arena, pan de cobre, bicarbonato, pintura asfáltica",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Corgo es una excavación en la memoria mineral del mar: un círculo arcano que emerge como si hubiera permanecido siglos bajo las aguas, oxidándose, respirando, transformándose. La obra captura ese instante en que la materia revela huellas antiguas —un rastro, un sello, un fondo que vuelve a hablar.",
+          "Los pigmentos oxidados, el pan de cobre y las texturas arenosas generan un relieve que parece vivo, casi arqueológico. Cada capa funciona como sedimento acumulado por una marea insistente; cada grieta, como la escritura secreta de un tiempo que no vemos, pero que sostiene lo visible.",
+          "El círculo central no es perfecto: está roto, erosionado, abierto.",
+          "Ahí reside su verdad.",
+          "Es un símbolo que no encierra, sino que respira; un umbral que se oxida, se expande y se salva a sí mismo de desaparecer.",
+          "Aquí, Corgo es eco y vestigio:",
+          "una forma que regresa desde el fondo para recordarnos que nada se pierde del todo en el mar."
+        ],
+        "image": "/artworks/archivo/archivo-11.jpeg"
+      },
+      {
+        "id": "archivo-12",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Alborada",
+        "dimensions": "50 x 70 cm - lienzo",
+        "catalogCode": "XC 037",
+        "materials": "Acrílico, gesso, arena , pan de oro",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Alborada nace en el límite exacto en el que la noche cede. La luz no irrumpe: persuade. Avanza lenta sobre el agua, tiñendo el horizonte de un dorado que parece recordar al mar quién fue primero: la claridad.",
+          "La textura guarda el eco de un terreno que ha resistido la sombra. El azul profundo todavía sostiene el peso de lo vivido, pero el oro—fino, leve, irrepetible—traza la promesa de un día que se abre paso incluso en los cuerpos cansados.",
+          "No es un amanecer externo: es el momento en que la mirada decide levantarse.",
+          "Alborada es ese lugar donde el paisaje y el alma coinciden en una sola verdad: la luz vuelve siempre."
+        ],
+        "image": "/artworks/archivo/archivo-12.jpeg"
+      },
+      {
+        "id": "archivo-13",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Berbés",
+        "dimensions": "70 x 90 cm - lienzo",
+        "catalogCode": "XC 038",
+        "materials": "Acrílico, gesso, arena , pan de oro",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Berbés es la memoria líquida de un lugar donde el mar no solo llega: cría vida.",
+          "Las capas de arena y gesso dibujan la respiración de una costa que ha visto partir y volver a generaciones enteras. La ola, densa y translúcida, se curva como un gesto antiguo: el abrazo que sostiene incluso cuando uno no lo sabe.",
+          "En la superficie, el pan de oro prende como una chispa de dignidad: la luz que permanece después de la tormenta. Nada aquí es decorativo; cada trazo guarda la tensión entre el mar que arrastra y el mar que ampara.",
+          "Berbés es territorio y es origen:",
+          "el lugar donde todo empieza a saberse verdadero."
+        ],
+        "image": "/artworks/archivo/archivo-13.jpg"
+      },
+      {
+        "id": "archivo-14",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Caruso",
+        "dimensions": "30 x 40 cm - lienzo",
+        "catalogCode": "XC 040",
+        "materials": "Acrílico, gesso, arena , bicarbonato, tintas acrílicas",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "En Caruso , el color no describe: canta.",
+          "La pincelada central vibra como un pecho que se abre para dejar salir una voz antigua, una voz hecha de herida y de potencia.",
+          "El rojo incandescente asciende como un aria que rompe el silencio interior; el turquesa y el negro responden como un coro de profundidades. Todo parece en movimiento, como si la materia estuviera afinándose para alcanzar una nota imposible.",
+          "Esta obra es el instante en que el alma —por fin— se escucha a sí misma y se atreve a resonar."
+        ],
+        "image": "/artworks/archivo/archivo-14.jpeg"
+      },
+      {
+        "id": "archivo-15",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Eixo",
+        "dimensions": "60 x 80 cm - lienzo",
+        "catalogCode": "XC 041",
+        "materials": "Acrílico, gesso, arena , pan de oro, vendas de algodón, tintas",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Eixo es el árbol que sostiene el cielo interior. Sus ramas, tensas y vivas, se abren como nervaduras de un cuerpo que recuerda su centro. El oro no adorna: marca la línea sagrada por donde circula la fuerza.",
+          "El fondo oceánico respira detrás, moviéndose como una atmósfera en transformación. Todo parece suspendido en un instante de revelación: el momento en que la raíz reconoce su propio poder y el tronco deja de inclinarse.",
+          "Esta obra es el gesto de afirmarse:",
+          "un eje que se erige para no volver a doblarse."
+        ],
+        "image": "/artworks/archivo/archivo-15.jpeg"
+      },
+      {
+        "id": "archivo-16",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Rexurdir",
+        "dimensions": "20 x 30 cm. Madera",
+        "catalogCode": "XC 042",
+        "materials": "Acrilico, polvo de mica, tintas.",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Es una obra nacida del tránsito: cuando algo que parecía agotado vuelve a moverse por dentro, sin ruido, sin épica, pero con verdad.",
+          "La materia aquí no estalla ni se impone.",
+          "Se reorganiza.",
+          "Se recompone.",
+          "Vuelve a respirar.",
+          "Rexurdir no representa un paisaje ni un gesto decorativo, sino un estado interno de reactivación suave: ese momento en el que la energía regresa después de la pausa, cuando el cuerpo y la emoción encuentran de nuevo su pulso ."
+        ],
+        "image": "/artworks/archivo/archivo-16.jpeg"
+      },
+      {
+        "id": "archivo-17",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Magosto",
+        "dimensions": "40 x 60 cm - Tablilla",
+        "catalogCode": "XC 044",
+        "materials": "Acrílico, gesso, arena , polvos de mica mineral",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Magosto encarna el calor que permanece cuando el fuego ya no está. La obra respira tierra templada, brasas que se apagan despacio y un resplandor rojo-ámbar que parece surgir desde dentro.",
+          "Las texturas ásperas evocan cortezas, frutos, suelo vivo: aquello que guarda la memoria del otoño y su ritual de reunión. Es una pieza silenciosa, pero llena de aliento; no representa la llama, sino la intimidad del rescoldo.",
+          "En su centro vibra esa luz humilde que acompaña, calienta y sostiene :",
+          "la luz que queda cuando todo lo demás se apaga."
+        ],
+        "image": "/artworks/archivo/archivo-17.jpg"
+      },
+      {
+        "id": "archivo-18",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Omphalos",
+        "dimensions": "50 x 70 cm - lienzo",
+        "catalogCode": "XC 046",
+        "materials": "Acrílico, gesso, arena , polvo de mica, tintas, vendas de algodón",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Omphalos es un árbol que asciende desde un vórtice de luz: el centro del mundo convertido en cuerpo . La espiral que emerge en el tronco no es un adorno, sino un origen: señala el punto donde la vida se concentra antes de expandirse.",
+          "Las ramas se abren con fuerza hacia un cielo turquesa atravesado de destellos, como si cada trazo buscara recuperar una dirección perdida. La materia —gruesa, rugosa, casi arqueológica— sostiene la imagen de un crecimiento que no empieza afuera, sino en el interior más profundo.",
+          "Esta obra habla de arraigo y de impulso: para elevarse, primero hay que recordar dónde arde el centro."
+        ],
+        "image": "/artworks/archivo/archivo-18.jpeg"
+      },
+      {
+        "id": "archivo-19",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Raigame",
+        "dimensions": "50 x 50 cm - lienzo",
+        "catalogCode": "XC 047",
+        "materials": "Acrílico, gesso, arena , polvo de mica, asfáltica, líquen",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Raigame es la cartografía íntima de un territorio que respira desde sus capas más hondas. En la obra conviven la luz turquesa del agua y la negrura mineral del subsuelo, como si ambas memorias —la líquida y la terrestre— se encontraran en un mismo pulso.",
+          "Las texturas profundas, casi telúricas, evocan un suelo antiguo que no deja de transformarse. Sobre él, los brillos de mica y pan de oro trazan un mapa de conexiones invisibles: raíces que no se ven, pero sostienen.",
+          "No es solo una tierra: es la pertenencia hecha materia, el lugar donde lo que fuimos sigue latiendo bajo la superficie."
+        ],
+        "image": "/artworks/archivo/archivo-19.jpeg"
+      },
+      {
+        "id": "archivo-20",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Shangri-la",
+        "dimensions": "60 x 80 cm - lienzo",
+        "catalogCode": "XC 048",
+        "materials": "Acrílico, gesso, arena , polvo de mica",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Shangri-la imagina un territorio imposible: un valle suspendido entre luz y silencio donde la materia parece recordar su origen sagrado. Las montañas se abren como puertas antiguas y el cielo desciende en tonos dorados, creando un horizonte que no pertenece del todo a este mundo.",
+          "En el centro, una flor emerge sobre el agua: no florece por azar, florece como gesto. Es la imagen de un lugar interior que se preserva incluso en medio del ruido, un espacio secreto donde la vida sigue brotando con dignidad.",
+          "Esta obra no representa un paisaje: es la intuición de un refugio , la memoria de un sitio que tal vez no existe, pero al que el alma siempre regresa."
+        ],
+        "image": "/artworks/archivo/archivo-20.jpeg"
+      },
+      {
+        "id": "archivo-21",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Ar",
+        "dimensions": "50 x 50 cm - lienzo",
+        "catalogCode": "XC 049",
+        "materials": "Acrílico, gesso, arena, piedras, papel , pan de oro",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Ar es una pieza que recoge la huella del mar cuando respira sobre la costa : capas de arena, gesso, papel y piedra que sedimentan memoria y luz.",
+          "La superficie se abre como un estallido de espuma que asciende, un gesto blanco que recuerda el instante en que el agua toca el aire y algo se eleva.",
+          "Los fragmentos minerales y el pan de oro actúan como restos preciosos",
+          "de un naufragio luminoso: pequeñas señales de lo que sobrevivió",
+          "y volvió a la orilla transformado.",
+          "Aquí el mar no sólo cubre: revela."
+        ],
+        "image": "/artworks/archivo/archivo-21.jpeg"
+      },
+      {
+        "id": "archivo-22",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Facho",
+        "dimensions": "30 x 40 cm - lienzo",
+        "catalogCode": "XC 050",
+        "materials": "Acrílico, tintas, asfáltica, pan de oro, gesso, arena",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Facho es un faro antiguo encendido desde el fondo.",
+          "Una corriente turquesa y profunda atraviesa la materia como una llamarada líquida, abriendo espacio entre sedimentos oscuros y memorias sumergidas.",
+          "La textura áspera —arena, gesso, asfalto— funciona como territorio erosionado por el tiempo; sobre él, el pan de oro aparece como brasas que no se apagan, destellos que guían incluso cuando todo parece perdido.",
+          "Aquí la luz no cae desde arriba: emerge desde dentro.",
+          "El cuadro respira como un faro subacuático que recuerda que incluso en el naufragio sigue existiendo una dirección, un pulso, una llamada ."
+        ],
+        "image": "/artworks/archivo/archivo-22.jpeg"
+      },
+      {
+        "id": "archivo-23",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Fogar",
+        "dimensions": "40 x 50 cm - lienzo",
+        "catalogCode": "XC 052",
+        "materials": "Acrílico, tintas, asfáltica, pan de oro, gesso, arena",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Fogar es el lugar al que regresa la marea cuando ya no puede más.",
+          "En la frontera entre el verde atlántico y la espuma erosionada, la materia se abre como una orilla antigua: restos, sedimentos, fragmentos de historia, luz que insiste.",
+          "La capa asfáltica resuena como fondo endurecido, memoria de lo que dolió; sobre ella, el pan de oro prende pequeños rescoldos, como brasas que siguen vivas aunque la tormenta haya pasado.",
+          "Este cuadro no representa un hogar físico: es la sensación de encontrar un lugar donde por fin no te hundes.",
+          "Un territorio interior que sostiene, que recibe lo que traes y lo transforma en quietud.",
+          "Fogar es puerto, refugio y límite suave.",
+          "La confirmación de que, incluso después del naufragio, siempre hay un sitio donde la luz aún reconoce tu nombre."
+        ],
+        "image": "/artworks/archivo/archivo-23.jpeg"
+      },
+      {
+        "id": "archivo-24",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Selene",
+        "dimensions": "50 x 70 cm - Lienzo",
+        "catalogCode": "XC 058",
+        "materials": "Acrílico, gesso mineral , arena, veladuras profundas.",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Selene es una contemplación del brillo lunar como geología suspendida: un astro cercano que respira luz fría sobre un océano de sombra.",
+          "La superficie revela cráteres, veladuras y rastros minerales que evocan una memoria antigua, como si la luna guardara en su piel el eco de todas las mareas.",
+          "El fondo oscuro funciona como un espacio en expansión: un cielo que no delimita, sino que invita a entrar.",
+          "Aquí la luz no ilumina: guía.",
+          "Selene es la presencia silenciosa que observa, la que marca ciclos, ritmos y renacimientos, la que recuerda que incluso en la noche más profunda existe un centro que permanece vivo."
+        ],
+        "image": "/artworks/archivo/archivo-24.jpeg"
+      },
+      {
+        "id": "archivo-25",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Titán",
+        "dimensions": "70 x 90 cm - lienzo",
+        "catalogCode": "XC 059",
+        "materials": "Acrílico, gesso, arena, veladuras acuosas",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Titán es una cartografía en espiral: un planeta que parece formarse mientras lo miras, como si su superficie aún estuviera en proceso de nacer.",
+          "Las líneas circulares funcionan como estratos en movimiento, capas de tiempo que se desplazan unas sobre otras, revelando un núcleo cálido y vivo.",
+          "El entorno oscuro abre un espacio sideral donde flotan órbitas, partículas y ecos de otros cuerpos celestes.",
+          "Es un paisaje cósmico que palpita: una geología del universo, donde el color y la luz se comportan como memoria en expansión.",
+          "Aquí el planeta no está quieto: crece, respira, se despliega.",
+          "Es una metáfora del origen —de todos los orígenes— y una invitación a contemplar cómo lo esencial se forma desde dentro hacia afuera."
+        ],
+        "image": "/artworks/archivo/archivo-25.jpeg"
+      },
+      {
+        "id": "archivo-26",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Rising Sirius",
+        "dimensions": "50 x 70 cm - Díptico",
+        "catalogCode": "XC 060",
+        "materials": "Acrílico, gesso, arena, veladuras acuosas",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Rising Sirius es un díptico que captura el ascenso de la estrella más brillante del firmamento: dos cuerpos de luz que emergen desde un océano cósmico en plena combustión.",
+          "Las dos piezas dialogan como si fuesen hermanas binarias, orbitando una misma fuerza interior.",
+          "Las texturas minerales abren un espacio donde materia y energía se mezclan: turbulencias, nebulosas, ondas expansivas que recuerdan el nacimiento de una estrella.",
+          "En el centro, los núcleos luminosos laten como dos corazones astrales que se buscan, se responden y se equilibran.",
+          "El díptico revela un movimiento ascendente: una elevación, un despertar, un regreso a la luz primigenia.",
+          "Aquí la estrella no solo brilla: se alza.",
+          "Es el gesto de una potencia que vuelve a encenderse."
+        ],
+        "image": "/artworks/archivo/archivo-26.jpeg"
+      },
+      {
+        "id": "archivo-27",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Tecesonos",
+        "dimensions": "70 x 90 cm - lienzo",
+        "catalogCode": "XC 061",
+        "materials": "Acrílico, gesso, arena, papel, pasta de modelar, red, tela",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Tecesonos es una luna que no ilumina desde fuera, sino desde dentro.",
+          "Una forma nacida de capas, hilos y sedimentos que evocan lo que se teje en silencio: vínculos, memorias, corrientes que sostienen sin ser vistas.",
+          "La superficie funciona como un telar cósmico donde cada partícula —arena, papel, red, pigmento— actúa como un hilo que recoge lo vivido y lo transforma.",
+          "La red, casi oculta, vibra como una trama que recoge lo frágil; la luna, emergente y blanca, asciende como un amuleto que guarda la noche.",
+          "Aquí la materia se vuelve rito: un círculo que protege, un latido que se eleva, un espacio donde la luz se hila con la sombra para revelar una presencia serena.",
+          "Tecesonos es una luna tejida de memoria,",
+          "un refugio suspendido sobre un océano de azules profundos."
+        ],
+        "image": "/artworks/archivo/archivo-27.jpeg"
+      },
+      {
+        "id": "archivo-28",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Moiras",
+        "dimensions": "70 x 90 cm - lienzo",
+        "catalogCode": "XC 062",
+        "materials": "Acrílico, gesso, arena, tintas, polvo de mica dorado y nacarado, betún",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Moiras es una cartografía del destino, un tejido cósmico donde tres esferas laten como núcleos de tiempo: pasado, presente y futuro dialogando en un mismo plano de luz y sombra.",
+          "La superficie —erosionada, profunda, llena de veladuras— funciona como un mapa ancestral: cada grieta parece escrita por algo más antiguo que la mano, como si la materia guardara la memoria de lo que ya fue decidido y lo que aún está por nacer.",
+          "Las esferas brillan con polvo nacarado y oro, recordando la labor secreta de las Moiras: hilar, medir y cortar.",
+          "Aquí no hay tragedia, sino un orden íntimo: el reconocimiento de que toda vida se mueve entre tensiones, caminos y bifurcaciones que convergen en un mismo hilo luminoso.",
+          "Moiras es, en esencia, un cosmos gobernado por tres fuerzas que entrelazan lo humano y lo divino.",
+          "Un territorio donde el destino no aprisiona: revela."
+        ],
+        "image": "/artworks/archivo/archivo-28.jpeg"
+      },
+      {
+        "id": "archivo-29",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Eva",
+        "dimensions": "40 x 50 cm - lienzo",
+        "catalogCode": "XC 063",
+        "materials": "Acrílico, tintas.",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Eva es una génesis íntima : una esfera de carne y luz que emerge entre pigmentos en ebullición, como si el primer latido del universo tomara forma humana.",
+          "La superficie vibra con veladuras y tensiones cromáticas que sugieren nacimiento, pulsación, deseo. La materia no describe un cuerpo: lo convoca.",
+          "En esta forma redonda —códice de origen, vientre, planeta— se entrelazan lo biológico y lo cósmico, lo femenino y lo primordial.",
+          "Aquí Eva no es mito ni relato moral: es la primera vibración, la energía que da inicio a todo ciclo creativo.",
+          "Cada trazo funciona como una célula que despierta; cada color, como una memoria de vida que aún no sabe que existe. La obra respira expansión, urgencia, potencia ancestral.",
+          "Porque Eva no cuenta el origen del mundo: lo encarna."
+        ],
+        "image": "/artworks/archivo/archivo-29.jpeg"
+      },
+      {
+        "id": "archivo-30",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Adán",
+        "dimensions": "40 x 50 cm - lienzo",
+        "catalogCode": "XC 064",
+        "materials": "Acrílico, tintas.",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Adán es una erupción de tierra y océano: un núcleo esférico donde la materia se organiza por primera vez como voluntad de forma.",
+          "Aquí el origen no desciende del cielo: brota de la geología íntima del universo.",
+          "Los verdes, turquesas y óxidos se entrelazan como placas tectónicas recién nacidas, revelando una energía que empuja hacia afuera: impulso, movimiento, respiración primigenia.",
+          "La obra late como un planeta recién formado —vivo, húmedo, turbulento— que busca su equilibrio entre la luz y la sombra.",
+          "En Adán, lo humano es apenas intuición:",
+          "una fuerza que despierta, un gesto que toma cuerpo dentro del caos creador.",
+          "Mientras Eva encarna el pulso de la vida, Adán representa la materia que decide levantarse, el primer acto de afirmación del ser.",
+          "Ambos forman un díptico invisible: dos vibraciones nacidas del mismo estallido, dos modos de decir origen."
+        ],
+        "image": "/artworks/archivo/archivo-30.jpeg"
+      },
+      {
+        "id": "archivo-31",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Solpor",
+        "dimensions": "30 x 40 cm - Díptico",
+        "catalogCode": "XC 067",
+        "materials": "Acrílico, gesso, arena.",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Solpor es el instante en que el día se inclina hacia el silencio.",
+          "Un horizonte cálido se despliega en dos cuerpos que comparten un mismo resplandor: ocres, rosados y rojos que se derraman como luz que desciende.",
+          "Las texturas, casi minerales, evocan la piel de una tierra que respira al final de la tarde: un latido lento, una combustión suave, una despedida luminosa.",
+          "Aquí la forma se divide para intensificar su eco: dos superficies que hablan desde una misma caída del sol, dos presencias que sostienen el mismo fulgor.",
+          "Es un díptico-crepúsculo: un territorio donde el día se entrega, y la luz, aún viva, se vuelve memoria."
+        ],
+        "image": "/artworks/archivo/archivo-31.jpg"
+      },
+      {
+        "id": "archivo-32",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Carril",
+        "dimensions": "30 x 40 cm - Díptico",
+        "catalogCode": "XC 068",
+        "materials": "Acrílico, gesso, arena.",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Carril es una marea quieta: dos planos que respiran en un mismo ritmo azul.",
+          "La superficie trabaja como una deriva suave donde el agua se vuelve textura, gesto y profundidad calma.",
+          "Los relieves evocan la arena que se repliega bajo un mar en reposo, la huella líquida de una bajamar que revela caminos, silencios, territorios íntimos.",
+          "En este díptico la forma se divide para amplificar su horizonte: dos cuerpos que comparten una misma claridad atlántica, dos orillas que se buscan sin moverse.",
+          "Es un paisaje suspendido, un intervalo de luz que conserva la serenidad de la costa cuando todo se aquieta ."
+        ],
+        "image": "/artworks/archivo/archivo-32.jpg"
+      },
+      {
+        "id": "archivo-33",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "MEMORIAS III",
+        "dimensions": "32 x 95 cm - MDF",
+        "catalogCode": "XC 071",
+        "materials": "Acrílico, gesso, arena, pan de oro, conchas.",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Memorias III es una pieza concebida como un fragmento de costa viva: capas de arena, gesso, pan de oro y conchas que sedimentan gestos, mareas y resonancias antiguas.",
+          "Aquí el paisaje no se representa: emerge.",
+          "La superficie funciona como una geología emocional donde cada relieve recuerda una memoria distinta —un eco de luz, una erosión, una vibración que persiste.",
+          "Su forma horizontal refuerza la sensación de horizonte:",
+          "una franja de mundo que invita a habitar la calma, el movimiento y la profundidad del Atlántico interior.",
+          "Es una memoria abierta, un territorio que sigue respirando ."
+        ],
+        "image": "/artworks/archivo/archivo-33.jpeg"
+      },
+      {
+        "id": "archivo-34",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Sumidoiro",
+        "dimensions": "20 x 30 cm. Madera",
+        "catalogCode": "XC 074",
+        "materials": "Acrílico, gesso, pan de oro y pintura asfáltica.",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Sumidoiro es una pieza que se adentra en la caída del agua hacia su propio centro: un remolino donde la materia se oscurece, vibra y se transforma.",
+          "Las veladuras turquesas y los negros minerales construyen un paisaje en movimiento, como si el océano revelara su zona de arrastre —esa frontera donde la luz se hunde para renacer más profunda.",
+          "El pan de oro actúa como destello atrapado: fragmentos de claridad que resisten antes de ser absorbidos por la corriente. Cada relieve funciona como un pulso que desciende, una fuerza que empuja hacia lo subterráneo.",
+          "Aquí, Sumidoiro es tránsito:",
+          "una marea que desciende para volver a aparecer en otro lugar."
+        ],
+        "image": "/artworks/archivo/archivo-34.jpeg"
+      },
+      {
+        "id": "archivo-35",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Muller",
+        "dimensions": "30 x 40 cm - A3",
+        "catalogCode": "XC 084",
+        "materials": "Acrílico, arena, gesso, tintas",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Muller es un paisaje emocional en formato sencillo: capas de color que recuerdan piel, mareas y estados internos.",
+          "Sus tonos - turquesas, rosados, tierras - mezclan fuerza y delicadeza.",
+          "Una pieza que respira sensibilidad y deja que lo femenino se muestre sin esfuerzo."
+        ],
+        "image": "/artworks/archivo/archivo-35.jpeg"
+      },
+      {
+        "id": "archivo-36",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Perséfone",
+        "dimensions": "50 x 70 cm - lienzo",
+        "catalogCode": "XC 107",
+        "materials": "Acrílico, tintas, pan de oro",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Perséfone es una obra de tránsito y equilibrio.",
+          "Una corriente que se pliega y se despliega, como un movimiento interior que aprende a volver a la luz sin romperse.",
+          "Las formas serpenteantes atraviesan el plano como caminos de ida y regreso : descensos suaves, ascensos contenidos. El color —azules, violetas y blancos— construye una atmósfera serena, mientras el pan de oro aparece de forma sutil, como un destello que no irrumpe, sino que acompaña. Esta pieza no habla de ruptura, sino de ritmo. De la capacidad de habitar dos estados a la vez: profundidad y claridad, pausa y movimiento.",
+          "Perséfone pertenece a la serie Cosmoxénese, donde cada obra es entendida como un fragmento de origen: no una representación, sino una experiencia sensible que invita a permanecer .",
+          "Es una obra pensada para espacios vivos, donde la luz pueda recorrerla a lo largo del día y activar sus matices sin imponerse al entorno."
+        ],
+        "image": "/artworks/archivo/archivo-36.jpeg"
+      },
+      {
+        "id": "archivo-37",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Numa",
+        "dimensions": "30 x 40 cm - lienzo",
+        "catalogCode": "XC 108",
+        "materials": "Acrílico, madera, pasta de modelar, gesso",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Numa es una obra de escucha .",
+          "Una superficie donde la materia no se ordena: se deposita , como lo hace el tiempo sobre la roca o la sal sobre la piel.",
+          "El azul profundo actúa como fondo vital, atravesado por estratos, incisiones y pequeños relieves que recuerdan a restos orgánicos, huellas minerales o fragmentos recogidos tras un naufragio. El dorado aparece de forma irregular, erosionado, integrado en la materia, no como ornamento sino como señal de persistencia. Esta obra no busca armonía inmediata.",
+          "Habla de resistencia silenciosa , de aquello que permanece incluso después del impacto.",
+          "Numa pertenece a la serie Naufragios, donde cada pieza funciona como un vestigio: no del desastre, sino de lo que logra sobrevivir a él. Es una obra íntima, densa, pensada para ser observada de cerca, donde cada capa revela una historia táctil y contenida.",
+          "Una pieza que no se impone al espacio, pero que lo ancla."
+        ],
+        "image": "/artworks/archivo/archivo-37.jpeg"
+      },
+      {
+        "id": "archivo-38",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Inverno",
+        "dimensions": "30 x 40 cm - Tríptico lienzo",
+        "catalogCode": "XC 109",
+        "materials": "Acrílico, gesso, arena, mica mineral, pasta de modelar",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Inverno trabaja sobre la idea de retorno sin dramatismo.",
+          "No como recuerdo, sino como movimiento constante: avanzar, retroceder y volver a tocar.",
+          "La obra se organiza en capas que conservan huella.",
+          "Las veladuras frías abren distancia; la arena y los blancos densos marcan el punto de contacto.",
+          "Nada se fija del todo: cada gesto queda suspendido en un estado intermedio, como una marea que reconoce su origen sin detenerse.",
+          "El formato tríptico introduce ritmo y repetición.",
+          "No divide la imagen: la mantiene en circulación.",
+          "El ojo no se posa; recorre.",
+          "Inverno no representa un paisaje ni una estación.",
+          "Sostiene un estado de pertenencia silenciosa:",
+          "la certeza de que volver no es retroceder,",
+          "sino reconocer el lugar desde el que algo sigue moviéndose."
+        ],
+        "image": "/artworks/archivo/archivo-38.jpg"
+      },
+      {
+        "id": "archivo-39",
+        "series": "archivo",
+        "seriesTitle": "Archivo",
+        "group": null,
+        "title": "Bahía interior",
+        "dimensions": "30 x 40 cm - Tablilla",
+        "catalogCode": "XC 121",
+        "materials": "Acrílico, gesso mineral , arena, veladuras profundas y conchas.",
+        "available": false,
+        "status": "private_collection",
+        "story": [
+          "Bahía interior se adentra en la vibración íntima de las profundidades marinas, en ese territorio donde la luz apenas llega pero la vida continúa latiendo. Un espacio abisal, silencioso y fértil, donde la materia se vuelve memoria y el tiempo se condensa en capas.",
+          "Las texturas mineralizadas y las veladuras oscuras construyen un campo pulsante, casi orgánico, que evoca el ritmo secreto del océano: un latido lento, contenido, que sostiene la vida desde lo invisible. La obra no representa un lugar físico, sino un estado interior: una bahía simbólica donde resguardo, transformación y origen se confunden.",
+          "Aquí, la pintura se convierte en geología emocional. Cada estrato guarda un fragmento de silencio, cada pigmento una huella de profundidad. Bahía interior invita a sumergirse en ese espacio donde el mar deja de ser paisaje para convertirse en conciencia."
+        ],
+        "image": "/artworks/archivo/archivo-39.jpeg"
+      }
+    ]
+  },
+  "heroLocalImage": "/images/xela-hero.jpeg"
+}

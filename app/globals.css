@@ -1,1 +1,83 @@
 @import "tailwindcss";
+
+@theme {
+  --color-gesso: #F6F3EC;
+  --color-linen: #EDE7DA;
+  --color-sand: #D8D0C1;
+  --color-atlantic: #0E2A38;
+  --color-abyss: #081A24;
+  --color-seagreen: #4B6E68;
+  --color-seafoam: #8AA6A0;
+  --color-ochre: #B8935A;
+  --color-charcoal: #1A1D1E;
+
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-jakarta), -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #F6F3EC;
+    color: #0E2A38;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #F6F3EC;
+    color: #0E2A38;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: rgba(75, 110, 104, 0.22);
+    color: #0E2A38;
+  }
+}
+
+/* Subtle mineral paper / gesso grain */
+.gesso-grain {
+  background-image: radial-gradient(rgba(14, 42, 56, 0.035) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Gallery slow easing */
+.gallery-ease {
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Hide scrollbar for mobile horizontal gallery rails */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes tideBreath {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+    opacity: 0.72;
+  }
+  50% {
+    transform: translateY(-6px) scale(1.015);
+    opacity: 1;
+  }
+}
+
+.animate-tide-breath {
+  animation: tideBreath 7s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-tide-breath {
+    animation: none;
+  }
+}

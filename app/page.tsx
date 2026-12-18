@@ -1,7 +1,5 @@
+import { PortfolioExperience } from "@/components/PortfolioExperience";
+
 export default function Home() {
-  return (
-    <main>
-      <div>Hello world!</div>
-    </main>
-  );
+  return <PortfolioExperience />;
 }
