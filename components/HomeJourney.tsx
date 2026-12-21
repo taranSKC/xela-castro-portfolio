@@ -10,7 +10,8 @@ import { Footer } from "./Footer";
 const HERO_SLIDES = [
   {
     id: "01",
-    image: "/images/hero-impasto-muse.jpg",
+    image: "/images/hero-impasto-desktop.jpg",
+    mobileImage: "/images/hero-impasto-mobile.jpg",
     titleEs: "Donde el mar se vuelve memoria.",
     titleEn: "Where the sea becomes memory.",
     subEs:
@@ -81,8 +82,8 @@ export function HomeJourney() {
     <div className="gesso-grain min-h-screen bg-gesso text-atlantic">
       {/* ACT I: FULL-SCREEN IMMERSIVE EDITORIAL HERO — ZERO GLITCH, HIGH CONTRAST */}
       <section className="relative flex min-h-[100svh] flex-col justify-between overflow-hidden bg-abyss pt-24 pb-8 text-gesso sm:pt-28 sm:pb-10">
-        {/* Full-bleed Cross-Dissolve Artwork Stack (never unmounted) */}
-        <div className="pointer-events-none absolute inset-0 overflow-hidden">
+        {/* Full-bleed Cross-Dissolve Artwork Stack (starts below fixed header on desktop so head is never cut) */}
+        <div className="pointer-events-none absolute inset-x-0 top-14 bottom-0 overflow-hidden sm:top-16">
           {HERO_SLIDES.map((s, i) => {
             const isActive = i === slideIdx;
             return (
@@ -94,14 +95,35 @@ export function HomeJourney() {
                     : "z-0 scale-105 opacity-0"
                 }`}
               >
-                <Image
-                  src={s.image}
-                  alt={lang === "es" ? s.titleEs : s.titleEn}
-                  fill
-                  priority={i === 0}
-                  sizes="100vw"
-                  className="object-cover object-center contrast-[1.05] saturate-[1.06]"
-                />
+                {"mobileImage" in s && s.mobileImage ? (
+                  <>
+                    <Image
+                      src={s.mobileImage}
+                      alt={lang === "es" ? s.titleEs : s.titleEn}
+                      fill
+                      priority={i === 0}
+                      sizes="100vw"
+                      className="object-cover object-top contrast-[1.05] saturate-[1.06] md:hidden"
+                    />
+                    <Image
+                      src={s.image}
+                      alt={lang === "es" ? s.titleEs : s.titleEn}
+                      fill
+                      priority={i === 0}
+                      sizes="100vw"
+                      className="hidden object-cover object-top contrast-[1.05] saturate-[1.06] md:block"
+                    />
+                  </>
+                ) : (
+                  <Image
+                    src={s.image}
+                    alt={lang === "es" ? s.titleEs : s.titleEn}
+                    fill
+                    priority={i === 0}
+                    sizes="100vw"
+                    className="object-cover object-center contrast-[1.05] saturate-[1.06]"
+                  />
+                )}
               </div>
             );
           })}
