@@ -25,6 +25,17 @@ const STATEMENT_EN = [
   "My work does not seek to represent the ocean, but to think through it.",
 ];
 
+const STUDIO_GALLERY = [
+  { src: "/images/xela-gallery/xela-01.jpeg", captionEs: "En el caballete", captionEn: "At the easel" },
+  { src: "/images/xela-gallery/xela-04.jpeg", captionEs: "Los pinceles", captionEn: "The brushes" },
+  { src: "/images/xela-gallery/xela-05.jpeg", captionEs: "Frente al horizonte", captionEn: "Before the horizon" },
+  { src: "/images/xela-gallery/xela-06.jpeg", captionEs: "Espátula y mirada", captionEn: "Palette knife & gaze" },
+  { src: "/images/xela-gallery/xela-03.jpeg", captionEs: "Silencio en el estudio", captionEn: "Quiet in the studio" },
+  { src: "/images/xela-gallery/xela-07.jpeg", captionEs: "Materia viva", captionEn: "Living matter" },
+  { src: "/images/xela-gallery/xela-08.jpeg", captionEs: "El umbral", captionEn: "The threshold" },
+  { src: "/images/xela-gallery/xela-02.jpeg", captionEs: "Color y pulso", captionEn: "Color & pulse" },
+];
+
 export default function AboutPage() {
   const { lang } = useSite();
   const t = UI_COPY[lang].about;
@@ -40,7 +51,7 @@ export default function AboutPage() {
             <div className="overflow-hidden rounded-xl border border-sand bg-linen/50 p-3 shadow-[0_24px_60px_-20px_rgba(14,42,56,0.18)] sm:p-4">
               <div className="relative aspect-[4/5] w-full overflow-hidden rounded-lg bg-linen">
                 <Image
-                  src={catalog.about.localImage || "/images/xela-about.jpeg"}
+                  src="/images/xela-gallery/xela-05.jpeg"
                   alt="Xela Castro"
                   fill
                   priority
@@ -108,6 +119,44 @@ export default function AboutPage() {
             </div>
           </div>
         </div>
+
+        {/* Studio Portrait Gallery — All 8 Intimate Frames */}
+        <section id="galeria-estudio" className="mt-20 border-t border-sand pt-14">
+          <div className="max-w-xl">
+            <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-seagreen">
+              {lang === "es" ? "En el Estudio" : "In the Studio"}
+            </span>
+            <h2 className="mt-2 font-serif text-3xl font-normal tracking-tight sm:text-4xl">
+              {lang === "es"
+                ? "La escucha, el gesto y la materia."
+                : "Listening, gesture and matter."}
+            </h2>
+          </div>
+
+          <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4 sm:gap-6">
+            {STUDIO_GALLERY.map((item, idx) => (
+              <figure
+                key={idx}
+                className={`group overflow-hidden rounded-xl border border-sand/80 bg-linen/50 p-2 shadow-sm transition-transform duration-500 hover:-translate-y-1 ${
+                  idx % 2 === 1 ? "sm:translate-y-4" : ""
+                }`}
+              >
+                <div className="relative aspect-[3/4] w-full overflow-hidden rounded-lg bg-abyss">
+                  <Image
+                    src={item.src}
+                    alt={lang === "es" ? item.captionEs : item.captionEn}
+                    fill
+                    sizes="(max-width: 640px) 45vw, 22vw"
+                    className="object-cover transition-transform duration-700 gallery-ease group-hover:scale-105"
+                  />
+                </div>
+                <figcaption className="mt-2.5 px-1 font-serif text-sm italic text-atlantic/80">
+                  {lang === "es" ? item.captionEs : item.captionEn}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
       </main>
 
       <Footer />

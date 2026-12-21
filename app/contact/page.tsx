@@ -3,7 +3,6 @@
 import { FormEvent, Suspense, useState } from "react";
 import Image from "next/image";
 import { useSearchParams } from "next/navigation";
-import { catalog } from "@/lib/catalog";
 import { UI_COPY } from "@/lib/i18n";
 import { useSite } from "@/components/SiteProvider";
 import { Footer } from "@/components/Footer";
@@ -67,10 +66,10 @@ function ContactFormInner() {
         </p>
 
         <div className="mt-8 overflow-hidden rounded-xl border border-sand bg-linen/50 p-3">
-          <div className="relative aspect-[4/3] w-full overflow-hidden rounded-lg">
+          <div className="relative aspect-[4/5] w-full overflow-hidden rounded-lg sm:aspect-[4/4]">
             <Image
-              src={catalog.contact.localImage || "/images/xela-contact.jpg"}
-              alt="Estudio de Xela Castro en Galicia"
+              src="/images/xela-gallery/xela-04.jpeg"
+              alt="Xela Castro en su estudio"
               fill
               priority
               sizes="(max-width: 1024px) 92vw, 38vw"

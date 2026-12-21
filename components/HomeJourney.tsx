@@ -253,9 +253,9 @@ export function HomeJourney() {
         </div>
       </section>
 
-      {/* ACT III: ABOUT THE ARTIST — EDITORIAL SPLIT */}
+      {/* ACT III: ABOUT THE ARTIST — INTERACTIVE PORTRAIT TRIPTYCH */}
       <section className="border-t border-sand/60 bg-linen/45 py-16 sm:py-24">
-        <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 sm:px-8 lg:grid-cols-12 lg:gap-14 lg:px-12">
+        <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-14 lg:px-12">
           <div className="lg:col-span-5">
             <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-seagreen">
               {lang === "es" ? "Sobre la Artista" : "About the Artist"}
@@ -288,16 +288,81 @@ export function HomeJourney() {
             </div>
           </div>
 
+          {/* Staggered 3-Photo Real Artist Triptych */}
           <div className="lg:col-span-7">
-            <div className="relative aspect-[4/5] w-full overflow-hidden rounded-xl border border-sand bg-gesso shadow-[0_28px_60px_-20px_rgba(14,42,56,0.22)] sm:aspect-[16/11]">
-              <Image
-                src={catalog.about.localImage || "/images/xela-about.jpeg"}
-                alt="Xela Castro"
-                fill
-                sizes="(max-width: 1024px) 95vw, 55vw"
-                className="object-cover"
-              />
+            <div className="grid grid-cols-12 items-center gap-3 sm:gap-5">
+              <Link
+                href="/about"
+                className="group relative col-span-5 aspect-[3/4] overflow-hidden rounded-xl border border-sand bg-gesso shadow-[0_24px_50px_-18px_rgba(14,42,56,0.28)]"
+              >
+                <Image
+                  src="/images/xela-gallery/xela-01.jpeg"
+                  alt="Xela Castro en su caballete"
+                  fill
+                  sizes="(max-width: 1024px) 40vw, 22vw"
+                  className="object-cover transition-transform duration-700 gallery-ease group-hover:scale-105"
+                />
+              </Link>
+              <Link
+                href="/about"
+                className="group relative col-span-7 aspect-[4/5] translate-y-4 overflow-hidden rounded-xl border border-sand bg-gesso shadow-[0_28px_60px_-18px_rgba(14,42,56,0.32)] sm:translate-y-6"
+              >
+                <Image
+                  src="/images/xela-gallery/xela-04.jpeg"
+                  alt="Xela Castro con pinceles"
+                  fill
+                  sizes="(max-width: 1024px) 55vw, 32vw"
+                  className="object-cover transition-transform duration-700 gallery-ease group-hover:scale-105"
+                />
+              </Link>
             </div>
+          </div>
+        </div>
+
+        {/* Studio Contact Sheet — B&W & Color Intimate Strip */}
+        <div className="mx-auto mt-16 max-w-7xl px-5 sm:mt-20 sm:px-8 lg:px-12">
+          <div className="flex items-baseline justify-between border-b border-sand/80 pb-3">
+            <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-seagreen">
+              {lang === "es"
+                ? "Detrás del lienzo · Retratos de estudio"
+                : "Behind the Canvas · Studio Portraits"}
+            </span>
+            <Link
+              href="/about#galeria-estudio"
+              className="font-mono text-[10px] uppercase tracking-[0.16em] text-atlantic/70 hover:text-atlantic"
+            >
+              {lang === "es" ? "Ver galería →" : "View gallery →"}
+            </Link>
+          </div>
+
+          <div className="no-scrollbar mt-6 flex gap-4 overflow-x-auto pb-2 sm:grid sm:grid-cols-5 sm:gap-5 sm:overflow-visible">
+            {[
+              { src: "/images/xela-gallery/xela-06.jpeg", labelEs: "La mirada", labelEn: "The Gaze" },
+              { src: "/images/xela-gallery/xela-03.jpeg", labelEs: "El gesto", labelEn: "The Gesture" },
+              { src: "/images/xela-gallery/xela-05.jpeg", labelEs: "El horizonte", labelEn: "The Horizon" },
+              { src: "/images/xela-gallery/xela-07.jpeg", labelEs: "La materia", labelEn: "The Matter" },
+              { src: "/images/xela-gallery/xela-08.jpeg", labelEs: "El umbral", labelEn: "The Threshold" },
+            ].map((item, i) => (
+              <Link
+                key={i}
+                href="/about#galeria-estudio"
+                className="group relative w-44 shrink-0 sm:w-auto"
+              >
+                <div className="relative aspect-[3/4] overflow-hidden rounded-lg border border-sand/80 bg-abyss shadow-sm">
+                  <Image
+                    src={item.src}
+                    alt={lang === "es" ? item.labelEs : item.labelEn}
+                    fill
+                    sizes="(max-width: 640px) 176px, 18vw"
+                    className="object-cover transition-all duration-700 gallery-ease group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-abyss/60 via-transparent to-transparent opacity-60 transition-opacity group-hover:opacity-80" />
+                  <span className="absolute bottom-2.5 left-3 font-serif text-sm italic text-gesso">
+                    {lang === "es" ? item.labelEs : item.labelEn}
+                  </span>
+                </div>
+              </Link>
+            ))}
           </div>
         </div>
       </section>
